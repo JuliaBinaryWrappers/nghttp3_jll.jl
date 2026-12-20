@@ -1,170 +1,568 @@
 [[nghttp3]]
 arch = "aarch64"
-git-tree-sha1 = "d48cc7d82004a92546906bc75edacaef17dec029"
+git-tree-sha1 = "9165f2eff61ebba9b03446b32b8ddd5c53aa9584"
 os = "macos"
+os_version = "20.0.0"
 
     [[nghttp3.download]]
-    sha256 = "969715530546a593ed0447062b6e3df24528f79c4ac81bba16b84cf546325e1b"
-    url = "https://github.com/JuliaBinaryWrappers/nghttp3_jll.jl/releases/download/nghttp3-v1.19.0+0/nghttp3.v1.19.0.aarch64-apple-darwin.tar.gz"
+    sha256 = "42bc765a68a4fc25e2b2af902441688eff470dc8dfd15a256e05ae11a6dca7f6"
+    url = "https://github.com/JuliaBinaryWrappers/nghttp3_jll.jl/releases/download/nghttp3-v1.20.0/nghttp3.v1.20.0.aarch64-apple-darwin20.tar.gz"
 [[nghttp3]]
 arch = "aarch64"
-git-tree-sha1 = "768c29ecf37680f56f8f6a66abd2041b30898738"
+git-tree-sha1 = "b5b606e8f4bcc7ce94dd9b46069bd9285ee482be"
 libc = "glibc"
 os = "linux"
 
     [[nghttp3.download]]
-    sha256 = "0062d9a8d89a27e983cfbde18fb9d01f5221ad667637836fc7034576392d25d6"
-    url = "https://github.com/JuliaBinaryWrappers/nghttp3_jll.jl/releases/download/nghttp3-v1.19.0+0/nghttp3.v1.19.0.aarch64-linux-gnu.tar.gz"
+    sha256 = "730408b8b23a0798a19730280ade900fb399063c9d39d1e6c8ffc04b62a7d7a1"
+    url = "https://github.com/JuliaBinaryWrappers/nghttp3_jll.jl/releases/download/nghttp3-v1.20.0/nghttp3.v1.20.0.aarch64-linux-gnu.tar.gz"
 [[nghttp3]]
 arch = "aarch64"
-git-tree-sha1 = "290371152507a17ef06ea9d6c8416fbbe112c0a9"
+git-tree-sha1 = "5cf2e567933dcb8f9d20d02df774ab07677e3e80"
 libc = "musl"
 os = "linux"
 
     [[nghttp3.download]]
-    sha256 = "929da1664e7136cb014f6b0569eefc729e891262dc2d269454a069b3e0789762"
-    url = "https://github.com/JuliaBinaryWrappers/nghttp3_jll.jl/releases/download/nghttp3-v1.19.0+0/nghttp3.v1.19.0.aarch64-linux-musl.tar.gz"
+    sha256 = "a7dd6f236ed74c6850887b2af82c7410e4635dc7f76a8d4547e09a1232052675"
+    url = "https://github.com/JuliaBinaryWrappers/nghttp3_jll.jl/releases/download/nghttp3-v1.20.0/nghttp3.v1.20.0.aarch64-linux-musl.tar.gz"
 [[nghttp3]]
 arch = "aarch64"
-git-tree-sha1 = "e7f89cbc6d99f6b6a9c892b1bb173206480593bf"
+git-tree-sha1 = "0a4494ec2d8599da537e44f461eb06a35104505f"
 os = "freebsd"
+os_version = "14.1.0"
 
     [[nghttp3.download]]
-    sha256 = "38d29d20b14876b32046574c6075c16543cec28a2816350ec4d1a0eab6732b5b"
-    url = "https://github.com/JuliaBinaryWrappers/nghttp3_jll.jl/releases/download/nghttp3-v1.19.0+0/nghttp3.v1.19.0.aarch64-unknown-freebsd.tar.gz"
+    sha256 = "66b5bb516d501a08445982c81e68bffab08a603ee0545926fd17bf2035109ac8"
+    url = "https://github.com/JuliaBinaryWrappers/nghttp3_jll.jl/releases/download/nghttp3-v1.20.0/nghttp3.v1.20.0.aarch64-unknown-freebsd14.1.tar.gz"
 [[nghttp3]]
 arch = "armv6l"
 call_abi = "eabihf"
-git-tree-sha1 = "04cf9c7cab4f2445531676edae4e291e835d127c"
+git-tree-sha1 = "72f81310f636826876d7cc6389345a8fee11ca52"
 libc = "glibc"
 os = "linux"
 
     [[nghttp3.download]]
-    sha256 = "3fc0e79845baa5c644c53306a0ca82d249a372b881438f2a2edeb587206306d5"
-    url = "https://github.com/JuliaBinaryWrappers/nghttp3_jll.jl/releases/download/nghttp3-v1.19.0+0/nghttp3.v1.19.0.armv6l-linux-gnueabihf.tar.gz"
+    sha256 = "781e0f1ea8a0c3e3799c41ca7992c539fb13f6b4e8e467b326ba39b7641edb4a"
+    url = "https://github.com/JuliaBinaryWrappers/nghttp3_jll.jl/releases/download/nghttp3-v1.20.0/nghttp3.v1.20.0.armv6l-linux-gnueabihf.tar.gz"
 [[nghttp3]]
 arch = "armv6l"
 call_abi = "eabihf"
-git-tree-sha1 = "edf18899753cb6b6334b25bd6e9051be8bc818c4"
+git-tree-sha1 = "b6ed61b71de583dcda29a52a4e6dd84ce1cbb7f9"
 libc = "musl"
 os = "linux"
 
     [[nghttp3.download]]
-    sha256 = "a9271a3413cfb3869125e7c6459369fdb36f37296d71490424ac55c751bfb32b"
-    url = "https://github.com/JuliaBinaryWrappers/nghttp3_jll.jl/releases/download/nghttp3-v1.19.0+0/nghttp3.v1.19.0.armv6l-linux-musleabihf.tar.gz"
+    sha256 = "3e3f0fe6afda1f23a316eabe4aac0b24a02c8e8340f158a9756bf1d1fa4bfb80"
+    url = "https://github.com/JuliaBinaryWrappers/nghttp3_jll.jl/releases/download/nghttp3-v1.20.0/nghttp3.v1.20.0.armv6l-linux-musleabihf.tar.gz"
 [[nghttp3]]
 arch = "armv7l"
 call_abi = "eabihf"
-git-tree-sha1 = "52887628991b10c6e9ce6aa8fbf8bf394493807e"
+git-tree-sha1 = "1d8b884e2ac61c66227163824abbe9dc6fb21753"
 libc = "glibc"
 os = "linux"
 
     [[nghttp3.download]]
-    sha256 = "6816f533a74f0d5541a3c0d847e3e2e849a69571bab89be4544dfb362a508be9"
-    url = "https://github.com/JuliaBinaryWrappers/nghttp3_jll.jl/releases/download/nghttp3-v1.19.0+0/nghttp3.v1.19.0.armv7l-linux-gnueabihf.tar.gz"
+    sha256 = "0a634ac7196dafd99cff0d4acb4c06799fff2b61322e12bd36e46c58aebc9e3c"
+    url = "https://github.com/JuliaBinaryWrappers/nghttp3_jll.jl/releases/download/nghttp3-v1.20.0/nghttp3.v1.20.0.armv7l-linux-gnueabihf.tar.gz"
 [[nghttp3]]
 arch = "armv7l"
 call_abi = "eabihf"
-git-tree-sha1 = "dcb8198a9be64f34a455647aeab7c4936fb034fa"
+git-tree-sha1 = "a1a3fe833b2269bb8fe21349bc00b10810fb0b34"
 libc = "musl"
 os = "linux"
 
     [[nghttp3.download]]
-    sha256 = "3c9ef660cd3f291989a3e3230327ce4906f8b72cd2503963da16835dc9d7baf3"
-    url = "https://github.com/JuliaBinaryWrappers/nghttp3_jll.jl/releases/download/nghttp3-v1.19.0+0/nghttp3.v1.19.0.armv7l-linux-musleabihf.tar.gz"
+    sha256 = "8532da80651f81800e233101bf762a049c822cd604094223e37ab9b48efa5437"
+    url = "https://github.com/JuliaBinaryWrappers/nghttp3_jll.jl/releases/download/nghttp3-v1.20.0/nghttp3.v1.20.0.armv7l-linux-musleabihf.tar.gz"
 [[nghttp3]]
 arch = "i686"
-git-tree-sha1 = "d6fb7ad61839bd4a595a6ef47602a1e4a006afd2"
+git-tree-sha1 = "c83a163d8be8e9b4a32b3769bd7e649d005999fd"
 libc = "glibc"
 os = "linux"
 
     [[nghttp3.download]]
-    sha256 = "ca3ae58276044917f9faea538ad1bb40f99bdda1668021b0dcf8efac4c5120f7"
-    url = "https://github.com/JuliaBinaryWrappers/nghttp3_jll.jl/releases/download/nghttp3-v1.19.0+0/nghttp3.v1.19.0.i686-linux-gnu.tar.gz"
+    sha256 = "97cabb9a2900eed31c39aa6ab3d4967a4f348b05e34b29697673e0fc58f6c75d"
+    url = "https://github.com/JuliaBinaryWrappers/nghttp3_jll.jl/releases/download/nghttp3-v1.20.0/nghttp3.v1.20.0.i686-linux-gnu.tar.gz"
 [[nghttp3]]
 arch = "i686"
-git-tree-sha1 = "0d53dccd1a47fb0296b478f469468d6540b6cb83"
+git-tree-sha1 = "fdddc0ebfb0113039db60e06ce88cb35e148e54c"
 libc = "musl"
 os = "linux"
 
     [[nghttp3.download]]
-    sha256 = "c6564052443269389851fb386660234a55cb131d0d616afa523bc9d3d3c02eea"
-    url = "https://github.com/JuliaBinaryWrappers/nghttp3_jll.jl/releases/download/nghttp3-v1.19.0+0/nghttp3.v1.19.0.i686-linux-musl.tar.gz"
+    sha256 = "a4b22583e371401f3ee37866adeeeb07847c80e850876e04f2d899bb4e0f877f"
+    url = "https://github.com/JuliaBinaryWrappers/nghttp3_jll.jl/releases/download/nghttp3-v1.20.0/nghttp3.v1.20.0.i686-linux-musl.tar.gz"
 [[nghttp3]]
 arch = "i686"
-git-tree-sha1 = "554895eb27ee9be53433389ffe1d2593acd37495"
+git-tree-sha1 = "23c1bf1b6532984b19f77cba7b8a57c984a48a2e"
+libc = "msvcrt"
 os = "windows"
 
     [[nghttp3.download]]
-    sha256 = "d744835943eb9b498b8f4dc539bd86ff5f30c45c3cc4a7bc271362d1a80cfa80"
-    url = "https://github.com/JuliaBinaryWrappers/nghttp3_jll.jl/releases/download/nghttp3-v1.19.0+0/nghttp3.v1.19.0.i686-w64-mingw32.tar.gz"
+    sha256 = "cf20ef7b7420c5d1775f12c9a3809e6c61cc921cad12439ee3fdb1e9a49c291d"
+    url = "https://github.com/JuliaBinaryWrappers/nghttp3_jll.jl/releases/download/nghttp3-v1.20.0/nghttp3.v1.20.0.i686-w64-mingw32.tar.gz"
 [[nghttp3]]
 arch = "powerpc64le"
-git-tree-sha1 = "36c192e7070ae612ddbf90ea2cfff449f3ee082d"
+git-tree-sha1 = "03d9924642e64d97adc0f2bef31883e473774924"
 libc = "glibc"
 os = "linux"
 
     [[nghttp3.download]]
-    sha256 = "10dc2eed9e7444a4371af74b89735430bc8e112498dcea96a9163eae733835ac"
-    url = "https://github.com/JuliaBinaryWrappers/nghttp3_jll.jl/releases/download/nghttp3-v1.19.0+0/nghttp3.v1.19.0.powerpc64le-linux-gnu.tar.gz"
+    sha256 = "5b53eaef979194c847deb4bb9480a1f80476753a39811342e7c7f72ba5b16a46"
+    url = "https://github.com/JuliaBinaryWrappers/nghttp3_jll.jl/releases/download/nghttp3-v1.20.0/nghttp3.v1.20.0.powerpc64le-linux-gnu.tar.gz"
 [[nghttp3]]
 arch = "riscv64"
-git-tree-sha1 = "64515d2e6e4b9ee2dca0ef9bb7be8dc6ab039c8b"
+git-tree-sha1 = "d5f0307c80f2f26e063aac6c5e9603cacfbccd6b"
 libc = "glibc"
 os = "linux"
 
     [[nghttp3.download]]
-    sha256 = "b7b7f0ef4fc115e204d43880d1bd8dd104019cc5e83dd54c8dc340ab9ecfbcc2"
-    url = "https://github.com/JuliaBinaryWrappers/nghttp3_jll.jl/releases/download/nghttp3-v1.19.0+0/nghttp3.v1.19.0.riscv64-linux-gnu.tar.gz"
+    sha256 = "c4a64d531bf0e9db9027004e0296113455748be8dd8136d96d7026d644cc1d19"
+    url = "https://github.com/JuliaBinaryWrappers/nghttp3_jll.jl/releases/download/nghttp3-v1.20.0/nghttp3.v1.20.0.riscv64-linux-gnu.tar.gz"
 [[nghttp3]]
 arch = "x86_64"
-git-tree-sha1 = "11bf32ee3fa51a6c940d11988b99cf426032c63a"
+git-tree-sha1 = "55527ec77a11af42980defa0462a43514c303e0c"
 os = "macos"
+os_version = "14.0.0"
 
     [[nghttp3.download]]
-    sha256 = "497a739dd61a80d9f66409679d7d8f0d3d02593ab4ddc1811849049d5504c428"
-    url = "https://github.com/JuliaBinaryWrappers/nghttp3_jll.jl/releases/download/nghttp3-v1.19.0+0/nghttp3.v1.19.0.x86_64-apple-darwin.tar.gz"
+    sha256 = "b5a1e6caddccc24572148754a85884e23e553521476e43bc77e109ad4e93f57b"
+    url = "https://github.com/JuliaBinaryWrappers/nghttp3_jll.jl/releases/download/nghttp3-v1.20.0/nghttp3.v1.20.0.x86_64-apple-darwin14.tar.gz"
 [[nghttp3]]
 arch = "x86_64"
-git-tree-sha1 = "de1f3ace75b8ba47325e6c8659c939cf5d817006"
+git-tree-sha1 = "5d555d0aa622ceffd93bcab0989a55dddcdff3d3"
 libc = "glibc"
 os = "linux"
 
     [[nghttp3.download]]
-    sha256 = "d4cc1631d4a6ae48a91c2a06ad58db2b26664f9aacd6ff57bc19f5f6f55c8004"
-    url = "https://github.com/JuliaBinaryWrappers/nghttp3_jll.jl/releases/download/nghttp3-v1.19.0+0/nghttp3.v1.19.0.x86_64-linux-gnu.tar.gz"
+    sha256 = "25f2ad004b1b5a82deafae8dff38e3b3a1308fc805b7859795553cd86c9eaf75"
+    url = "https://github.com/JuliaBinaryWrappers/nghttp3_jll.jl/releases/download/nghttp3-v1.20.0/nghttp3.v1.20.0.x86_64-linux-gnu.tar.gz"
 [[nghttp3]]
 arch = "x86_64"
-git-tree-sha1 = "fa69bf21f77e817b7f703055dbeb5928770a5d43"
+git-tree-sha1 = "41a37d879a44eadbb447ee1c3810b838481771ec"
 libc = "glibc"
 os = "linux"
 sanitize = "memory"
 
     [[nghttp3.download]]
-    sha256 = "ed932ddf88e8c6b66efb191e21e670521d3bed944dbd88ecfc959cafa82462af"
-    url = "https://github.com/JuliaBinaryWrappers/nghttp3_jll.jl/releases/download/nghttp3-v1.19.0+0/nghttp3.v1.19.0.x86_64-linux-gnu-sanitize+memory.tar.gz"
+    sha256 = "a52436744d0f859d0c600c12df8d69b6782e46c2a227f095585a5b2550883f1b"
+    url = "https://github.com/JuliaBinaryWrappers/nghttp3_jll.jl/releases/download/nghttp3-v1.20.0/nghttp3.v1.20.0.x86_64-linux-gnu-sanitize+memory.tar.gz"
 [[nghttp3]]
 arch = "x86_64"
-git-tree-sha1 = "a46ab270bb1b43721f5131aa499ac6e0070dd017"
+git-tree-sha1 = "ada56059d1887483aa87385c6743bb846ddea850"
 libc = "musl"
 os = "linux"
 
     [[nghttp3.download]]
-    sha256 = "a93c27691de8ff92c647625104e0e827321f5ae0220bb437b99f35462b465e9d"
-    url = "https://github.com/JuliaBinaryWrappers/nghttp3_jll.jl/releases/download/nghttp3-v1.19.0+0/nghttp3.v1.19.0.x86_64-linux-musl.tar.gz"
+    sha256 = "3167f1179055ed58c27e4f501b3c3b3653a46dac511cde8d90d2d8e76f5dba68"
+    url = "https://github.com/JuliaBinaryWrappers/nghttp3_jll.jl/releases/download/nghttp3-v1.20.0/nghttp3.v1.20.0.x86_64-linux-musl.tar.gz"
 [[nghttp3]]
 arch = "x86_64"
-git-tree-sha1 = "c0bce7364d34a955ea2123952d485847572153e0"
+git-tree-sha1 = "eec9ce7d00ffdb8d9be5256d9ee384f2c5df6c99"
 os = "freebsd"
+os_version = "14.1.0"
 
     [[nghttp3.download]]
-    sha256 = "6cb8fd1c30549fd4610eb4a8575862a5366e9495a1f82e5488c4b9b17b24fab6"
-    url = "https://github.com/JuliaBinaryWrappers/nghttp3_jll.jl/releases/download/nghttp3-v1.19.0+0/nghttp3.v1.19.0.x86_64-unknown-freebsd.tar.gz"
+    sha256 = "c5461a306f996842e7952db7e67842e3422744f335e0d9d25b24bd0d65265d48"
+    url = "https://github.com/JuliaBinaryWrappers/nghttp3_jll.jl/releases/download/nghttp3-v1.20.0/nghttp3.v1.20.0.x86_64-unknown-freebsd14.1.tar.gz"
 [[nghttp3]]
 arch = "x86_64"
-git-tree-sha1 = "d0d73fc7c1142fe587c4646d5a602dbfc8f31fd5"
+git-tree-sha1 = "5c07c708ad76b2ffa3f293266f1c9a0b866191b5"
+libc = "msvcrt"
 os = "windows"
 
     [[nghttp3.download]]
-    sha256 = "4b5cd09b37ccc1761da6efa9953baab044f6373049dd53841577433ef19694fd"
-    url = "https://github.com/JuliaBinaryWrappers/nghttp3_jll.jl/releases/download/nghttp3-v1.19.0+0/nghttp3.v1.19.0.x86_64-w64-mingw32.tar.gz"
+    sha256 = "cb332e1f32ec8d233a65d8c1efede47646dd1898f009b9726e40fe0f15312ce3"
+    url = "https://github.com/JuliaBinaryWrappers/nghttp3_jll.jl/releases/download/nghttp3-v1.20.0/nghttp3.v1.20.0.x86_64-w64-mingw32.tar.gz"
+
+[[nghttp3-build_log]]
+arch = "aarch64"
+git-tree-sha1 = "755947188c9fc9fc738aebb13eebaef5432f87c9"
+lazy = true
+os = "macos"
+os_version = "20.0.0"
+
+    [[nghttp3-build_log.download]]
+    sha256 = "6ab006db0bb82ec1e5d74813c33d8ae924e324616ff90dc1e13c2d2cc6f90a0e"
+    url = "https://github.com/JuliaBinaryWrappers/nghttp3_jll.jl/releases/download/nghttp3-v1.20.0/nghttp3-build_log.v1.20.0.aarch64-apple-darwin20.tar.gz"
+[[nghttp3-build_log]]
+arch = "aarch64"
+git-tree-sha1 = "f67303be6d278b63bf76603ff019d2985063114f"
+lazy = true
+libc = "glibc"
+os = "linux"
+
+    [[nghttp3-build_log.download]]
+    sha256 = "723d68cc6deb9f585fddfdf469f94714a80eb2901567b879937df36bc79296ca"
+    url = "https://github.com/JuliaBinaryWrappers/nghttp3_jll.jl/releases/download/nghttp3-v1.20.0/nghttp3-build_log.v1.20.0.aarch64-linux-gnu.tar.gz"
+[[nghttp3-build_log]]
+arch = "aarch64"
+git-tree-sha1 = "5e70385e7055a62d8eabe40686b5e1135e58af87"
+lazy = true
+libc = "musl"
+os = "linux"
+
+    [[nghttp3-build_log.download]]
+    sha256 = "d8c185fff76b99e3365abf52a71b9c947e8c30c77f2582cd23eb5c97307ece55"
+    url = "https://github.com/JuliaBinaryWrappers/nghttp3_jll.jl/releases/download/nghttp3-v1.20.0/nghttp3-build_log.v1.20.0.aarch64-linux-musl.tar.gz"
+[[nghttp3-build_log]]
+arch = "aarch64"
+git-tree-sha1 = "76e60ce4e1dc49615fe3b155c29c0891bdbca73e"
+lazy = true
+os = "freebsd"
+os_version = "14.1.0"
+
+    [[nghttp3-build_log.download]]
+    sha256 = "b01316d4a48902da0d242aa075bbb2f38e94721c1a15a0ff7766bc3539abcc61"
+    url = "https://github.com/JuliaBinaryWrappers/nghttp3_jll.jl/releases/download/nghttp3-v1.20.0/nghttp3-build_log.v1.20.0.aarch64-unknown-freebsd14.1.tar.gz"
+[[nghttp3-build_log]]
+arch = "armv6l"
+call_abi = "eabihf"
+git-tree-sha1 = "06d57e523e707e4beca5a18204ddde9bad92923d"
+lazy = true
+libc = "glibc"
+os = "linux"
+
+    [[nghttp3-build_log.download]]
+    sha256 = "e60a0b0da9e0da7c8524c5dbce88bb3d9f129249d857c8e1a55e2e0ed24a2b49"
+    url = "https://github.com/JuliaBinaryWrappers/nghttp3_jll.jl/releases/download/nghttp3-v1.20.0/nghttp3-build_log.v1.20.0.armv6l-linux-gnueabihf.tar.gz"
+[[nghttp3-build_log]]
+arch = "armv6l"
+call_abi = "eabihf"
+git-tree-sha1 = "460ac9b6f2ad8bb3ab7c537cfe8006c80b4085e7"
+lazy = true
+libc = "musl"
+os = "linux"
+
+    [[nghttp3-build_log.download]]
+    sha256 = "c3c99df3529ee60c5401ebf0d6da60a23c0e578bc0999d2c910dfe821293a187"
+    url = "https://github.com/JuliaBinaryWrappers/nghttp3_jll.jl/releases/download/nghttp3-v1.20.0/nghttp3-build_log.v1.20.0.armv6l-linux-musleabihf.tar.gz"
+[[nghttp3-build_log]]
+arch = "armv7l"
+call_abi = "eabihf"
+git-tree-sha1 = "afca31c9e7d7502421638aa85addadc866a7180c"
+lazy = true
+libc = "glibc"
+os = "linux"
+
+    [[nghttp3-build_log.download]]
+    sha256 = "d2f885beab1a7745fc2c9de13a431d5e50d2267ca6f36c278c64a47e17224b79"
+    url = "https://github.com/JuliaBinaryWrappers/nghttp3_jll.jl/releases/download/nghttp3-v1.20.0/nghttp3-build_log.v1.20.0.armv7l-linux-gnueabihf.tar.gz"
+[[nghttp3-build_log]]
+arch = "armv7l"
+call_abi = "eabihf"
+git-tree-sha1 = "9079716d540f2f6898dcce1d4297efdf5b9b1174"
+lazy = true
+libc = "musl"
+os = "linux"
+
+    [[nghttp3-build_log.download]]
+    sha256 = "94fb79a28c927ef7b0766756334a293619671e3e5c779ab2d943b3ae7a247424"
+    url = "https://github.com/JuliaBinaryWrappers/nghttp3_jll.jl/releases/download/nghttp3-v1.20.0/nghttp3-build_log.v1.20.0.armv7l-linux-musleabihf.tar.gz"
+[[nghttp3-build_log]]
+arch = "i686"
+git-tree-sha1 = "1f70f283c0e3dae97520ef1c520efc8132502e6a"
+lazy = true
+libc = "glibc"
+os = "linux"
+
+    [[nghttp3-build_log.download]]
+    sha256 = "e246d6634143b0d137c22409a9457c444cdead1785915fafddb8b2290b33b8ff"
+    url = "https://github.com/JuliaBinaryWrappers/nghttp3_jll.jl/releases/download/nghttp3-v1.20.0/nghttp3-build_log.v1.20.0.i686-linux-gnu.tar.gz"
+[[nghttp3-build_log]]
+arch = "i686"
+git-tree-sha1 = "85b686bbd5a7a9ff572da951206791b0ee32d206"
+lazy = true
+libc = "musl"
+os = "linux"
+
+    [[nghttp3-build_log.download]]
+    sha256 = "333a8bf302472adc4d53d654dd323c7928ed4094b6911fd848afbf5f99f0ce8f"
+    url = "https://github.com/JuliaBinaryWrappers/nghttp3_jll.jl/releases/download/nghttp3-v1.20.0/nghttp3-build_log.v1.20.0.i686-linux-musl.tar.gz"
+[[nghttp3-build_log]]
+arch = "i686"
+git-tree-sha1 = "c0149bd4e51589f471eec43fc81802d09fa35e53"
+lazy = true
+libc = "msvcrt"
+os = "windows"
+
+    [[nghttp3-build_log.download]]
+    sha256 = "c59cfca3088e1aab538a4ebc71ad8fe9a1ba4f75199bb419c6545db613ef5f29"
+    url = "https://github.com/JuliaBinaryWrappers/nghttp3_jll.jl/releases/download/nghttp3-v1.20.0/nghttp3-build_log.v1.20.0.i686-w64-mingw32.tar.gz"
+[[nghttp3-build_log]]
+arch = "powerpc64le"
+git-tree-sha1 = "f9619f7391bf8a38bcc49146694cbea8e190d7c6"
+lazy = true
+libc = "glibc"
+os = "linux"
+
+    [[nghttp3-build_log.download]]
+    sha256 = "f88083ec9d75c3b7ba4b21026a6715b7fe90e703813b00a34f17cee0aea5ba2a"
+    url = "https://github.com/JuliaBinaryWrappers/nghttp3_jll.jl/releases/download/nghttp3-v1.20.0/nghttp3-build_log.v1.20.0.powerpc64le-linux-gnu.tar.gz"
+[[nghttp3-build_log]]
+arch = "riscv64"
+git-tree-sha1 = "74a4b4fc83b459240408283f6f152391c6890805"
+lazy = true
+libc = "glibc"
+os = "linux"
+
+    [[nghttp3-build_log.download]]
+    sha256 = "87418ff777599e90b9e4512d77379e92c07c7c6e099f2cfd62dcf72e2ebc8af8"
+    url = "https://github.com/JuliaBinaryWrappers/nghttp3_jll.jl/releases/download/nghttp3-v1.20.0/nghttp3-build_log.v1.20.0.riscv64-linux-gnu.tar.gz"
+[[nghttp3-build_log]]
+arch = "x86_64"
+git-tree-sha1 = "26a0321c45d734e40fee084e61d3c9c9a606480c"
+lazy = true
+os = "macos"
+os_version = "14.0.0"
+
+    [[nghttp3-build_log.download]]
+    sha256 = "054e2d470c68e276ae338c129e726466ad55961f4395fce03c1af54be13a5e99"
+    url = "https://github.com/JuliaBinaryWrappers/nghttp3_jll.jl/releases/download/nghttp3-v1.20.0/nghttp3-build_log.v1.20.0.x86_64-apple-darwin14.tar.gz"
+[[nghttp3-build_log]]
+arch = "x86_64"
+git-tree-sha1 = "2e151749cbf6d67145f0881517471bdaaa7c2ebc"
+lazy = true
+libc = "glibc"
+os = "linux"
+
+    [[nghttp3-build_log.download]]
+    sha256 = "d34ec3d95f8ce99d775caa03f8c7db6fc8e05c8ba5de96bf5269b73ed8161260"
+    url = "https://github.com/JuliaBinaryWrappers/nghttp3_jll.jl/releases/download/nghttp3-v1.20.0/nghttp3-build_log.v1.20.0.x86_64-linux-gnu.tar.gz"
+[[nghttp3-build_log]]
+arch = "x86_64"
+git-tree-sha1 = "846b629f5e7c2b0d3f786a11525360cc7f7cbe8f"
+lazy = true
+libc = "glibc"
+os = "linux"
+sanitize = "memory"
+
+    [[nghttp3-build_log.download]]
+    sha256 = "691ff06af77a5529e85b2e5b46bc089185a03e9204517a01806b66b862fd61f4"
+    url = "https://github.com/JuliaBinaryWrappers/nghttp3_jll.jl/releases/download/nghttp3-v1.20.0/nghttp3-build_log.v1.20.0.x86_64-linux-gnu-sanitize+memory.tar.gz"
+[[nghttp3-build_log]]
+arch = "x86_64"
+git-tree-sha1 = "3a1a5b436c12ec70268ed0de98c6019d78d49156"
+lazy = true
+libc = "musl"
+os = "linux"
+
+    [[nghttp3-build_log.download]]
+    sha256 = "66d57f7a5b7d083ce11104630229ca844ae163b2757b1dc5ea14b092d48d46fe"
+    url = "https://github.com/JuliaBinaryWrappers/nghttp3_jll.jl/releases/download/nghttp3-v1.20.0/nghttp3-build_log.v1.20.0.x86_64-linux-musl.tar.gz"
+[[nghttp3-build_log]]
+arch = "x86_64"
+git-tree-sha1 = "df14325a0c141ab45e65e11b50993969e0330231"
+lazy = true
+os = "freebsd"
+os_version = "14.1.0"
+
+    [[nghttp3-build_log.download]]
+    sha256 = "558bd84877752e33410d0ae8e4812ba5f606a6290f7a4b423a093d3780b8a270"
+    url = "https://github.com/JuliaBinaryWrappers/nghttp3_jll.jl/releases/download/nghttp3-v1.20.0/nghttp3-build_log.v1.20.0.x86_64-unknown-freebsd14.1.tar.gz"
+[[nghttp3-build_log]]
+arch = "x86_64"
+git-tree-sha1 = "36ba11ab239f704f5fc8d4317575359868dd7f56"
+lazy = true
+libc = "msvcrt"
+os = "windows"
+
+    [[nghttp3-build_log.download]]
+    sha256 = "0020dfeae75046716c5e0321646b40eee5200b50f8bb1e1205da337d10e4d75f"
+    url = "https://github.com/JuliaBinaryWrappers/nghttp3_jll.jl/releases/download/nghttp3-v1.20.0/nghttp3-build_log.v1.20.0.x86_64-w64-mingw32.tar.gz"
+
+[[nghttp3-extract_log]]
+arch = "aarch64"
+git-tree-sha1 = "53edb327b47611e6ac01c6f1de34c371f570e867"
+lazy = true
+os = "macos"
+os_version = "20.0.0"
+
+    [[nghttp3-extract_log.download]]
+    sha256 = "f2200b4d4be4844514edf489f32177080bd0150c619ca56644d6007f88bace83"
+    url = "https://github.com/JuliaBinaryWrappers/nghttp3_jll.jl/releases/download/nghttp3-v1.20.0/nghttp3-extract_log.v1.20.0.aarch64-apple-darwin20.tar.gz"
+[[nghttp3-extract_log]]
+arch = "aarch64"
+git-tree-sha1 = "3ddde271bcef5516dc328ed984d90a0270cde033"
+lazy = true
+libc = "glibc"
+os = "linux"
+
+    [[nghttp3-extract_log.download]]
+    sha256 = "99f4979ebe768df0ee6e1c87a900355ec854993d738f588727ec78b7bfba5112"
+    url = "https://github.com/JuliaBinaryWrappers/nghttp3_jll.jl/releases/download/nghttp3-v1.20.0/nghttp3-extract_log.v1.20.0.aarch64-linux-gnu.tar.gz"
+[[nghttp3-extract_log]]
+arch = "aarch64"
+git-tree-sha1 = "1e77e75f47130e6f666a1048dce8e1c7928f84ce"
+lazy = true
+libc = "musl"
+os = "linux"
+
+    [[nghttp3-extract_log.download]]
+    sha256 = "2354762ff580c5c42d94adcec15cddb1884bbc5350a78af2d318e079109ba2ec"
+    url = "https://github.com/JuliaBinaryWrappers/nghttp3_jll.jl/releases/download/nghttp3-v1.20.0/nghttp3-extract_log.v1.20.0.aarch64-linux-musl.tar.gz"
+[[nghttp3-extract_log]]
+arch = "aarch64"
+git-tree-sha1 = "f0e4390ae14cfd67bbd603fc1c9fd57f3e38d801"
+lazy = true
+os = "freebsd"
+os_version = "14.1.0"
+
+    [[nghttp3-extract_log.download]]
+    sha256 = "919b11d90ff66cf09061f157b870e988db5fd6fcb62ef070f3d2d230d5b91892"
+    url = "https://github.com/JuliaBinaryWrappers/nghttp3_jll.jl/releases/download/nghttp3-v1.20.0/nghttp3-extract_log.v1.20.0.aarch64-unknown-freebsd14.1.tar.gz"
+[[nghttp3-extract_log]]
+arch = "armv6l"
+call_abi = "eabihf"
+git-tree-sha1 = "7169ef2f9aff789aeb230a49b3ab60e072e61ab3"
+lazy = true
+libc = "glibc"
+os = "linux"
+
+    [[nghttp3-extract_log.download]]
+    sha256 = "c6eb2e7d772a41130d2c24bb7a49f19494362072b001a7589f67e42f61b79268"
+    url = "https://github.com/JuliaBinaryWrappers/nghttp3_jll.jl/releases/download/nghttp3-v1.20.0/nghttp3-extract_log.v1.20.0.armv6l-linux-gnueabihf.tar.gz"
+[[nghttp3-extract_log]]
+arch = "armv6l"
+call_abi = "eabihf"
+git-tree-sha1 = "e28497b3f3878350e8616b9d527c070b4a683702"
+lazy = true
+libc = "musl"
+os = "linux"
+
+    [[nghttp3-extract_log.download]]
+    sha256 = "39259eae3a30455c336d09c970a0762459deff6d7fc51a22e614852fe82e888e"
+    url = "https://github.com/JuliaBinaryWrappers/nghttp3_jll.jl/releases/download/nghttp3-v1.20.0/nghttp3-extract_log.v1.20.0.armv6l-linux-musleabihf.tar.gz"
+[[nghttp3-extract_log]]
+arch = "armv7l"
+call_abi = "eabihf"
+git-tree-sha1 = "0e4bd0709615e7d9a6a686f8d33f767c58c3fb65"
+lazy = true
+libc = "glibc"
+os = "linux"
+
+    [[nghttp3-extract_log.download]]
+    sha256 = "cdbae2da41f9861c3e9a3a8d3e5939872e59dd35f9ee9814ba6efacac69b5537"
+    url = "https://github.com/JuliaBinaryWrappers/nghttp3_jll.jl/releases/download/nghttp3-v1.20.0/nghttp3-extract_log.v1.20.0.armv7l-linux-gnueabihf.tar.gz"
+[[nghttp3-extract_log]]
+arch = "armv7l"
+call_abi = "eabihf"
+git-tree-sha1 = "a9671c8a951af1035d507266a147427ec6fc8441"
+lazy = true
+libc = "musl"
+os = "linux"
+
+    [[nghttp3-extract_log.download]]
+    sha256 = "4ce3dd7a4431a376a0d381b0151be2ef344ba392affb38a066f9eb8ca9d37ab9"
+    url = "https://github.com/JuliaBinaryWrappers/nghttp3_jll.jl/releases/download/nghttp3-v1.20.0/nghttp3-extract_log.v1.20.0.armv7l-linux-musleabihf.tar.gz"
+[[nghttp3-extract_log]]
+arch = "i686"
+git-tree-sha1 = "0faf6a42648785a9a88ed1b4315d430c3834f869"
+lazy = true
+libc = "glibc"
+os = "linux"
+
+    [[nghttp3-extract_log.download]]
+    sha256 = "3220745514ccf95be030b4550f5d381a3487f8c5c6aee87eb50704c40ef65e90"
+    url = "https://github.com/JuliaBinaryWrappers/nghttp3_jll.jl/releases/download/nghttp3-v1.20.0/nghttp3-extract_log.v1.20.0.i686-linux-gnu.tar.gz"
+[[nghttp3-extract_log]]
+arch = "i686"
+git-tree-sha1 = "e939def2d74e8784e126f723afe105c6626dd314"
+lazy = true
+libc = "musl"
+os = "linux"
+
+    [[nghttp3-extract_log.download]]
+    sha256 = "96dd53231f21d6445e607ee182d0fdd5075b3ebb492ead6c1b0e24c71d45811c"
+    url = "https://github.com/JuliaBinaryWrappers/nghttp3_jll.jl/releases/download/nghttp3-v1.20.0/nghttp3-extract_log.v1.20.0.i686-linux-musl.tar.gz"
+[[nghttp3-extract_log]]
+arch = "i686"
+git-tree-sha1 = "ef2a16df19f0751bbe43228b0dae19981d63c166"
+lazy = true
+libc = "msvcrt"
+os = "windows"
+
+    [[nghttp3-extract_log.download]]
+    sha256 = "2937df326c1fe3f397f95d771e70ee2dea0da168f1c94744a51b8a8051671117"
+    url = "https://github.com/JuliaBinaryWrappers/nghttp3_jll.jl/releases/download/nghttp3-v1.20.0/nghttp3-extract_log.v1.20.0.i686-w64-mingw32.tar.gz"
+[[nghttp3-extract_log]]
+arch = "powerpc64le"
+git-tree-sha1 = "6119ea6c1c1dfa3a8604937d9861b71f86713572"
+lazy = true
+libc = "glibc"
+os = "linux"
+
+    [[nghttp3-extract_log.download]]
+    sha256 = "c8d7c58e47c19856b4053b44e570f2929aa5fd0b4ccda93aafd28dcaf00a8dda"
+    url = "https://github.com/JuliaBinaryWrappers/nghttp3_jll.jl/releases/download/nghttp3-v1.20.0/nghttp3-extract_log.v1.20.0.powerpc64le-linux-gnu.tar.gz"
+[[nghttp3-extract_log]]
+arch = "riscv64"
+git-tree-sha1 = "b7dc996d73e5f24b0d10a685cca7706c51b8109c"
+lazy = true
+libc = "glibc"
+os = "linux"
+
+    [[nghttp3-extract_log.download]]
+    sha256 = "ac478ff2c173061eb70a9a9c8e3ccbcc6e3ee77a76e5932ce0ecddf486fae675"
+    url = "https://github.com/JuliaBinaryWrappers/nghttp3_jll.jl/releases/download/nghttp3-v1.20.0/nghttp3-extract_log.v1.20.0.riscv64-linux-gnu.tar.gz"
+[[nghttp3-extract_log]]
+arch = "x86_64"
+git-tree-sha1 = "81c44d3b528d863914d8746825979c321ed9225d"
+lazy = true
+os = "macos"
+os_version = "14.0.0"
+
+    [[nghttp3-extract_log.download]]
+    sha256 = "638fcf04fb5e8e2a3871e0746734a6e3e59791bddc0086ffb825cefa7aa8442a"
+    url = "https://github.com/JuliaBinaryWrappers/nghttp3_jll.jl/releases/download/nghttp3-v1.20.0/nghttp3-extract_log.v1.20.0.x86_64-apple-darwin14.tar.gz"
+[[nghttp3-extract_log]]
+arch = "x86_64"
+git-tree-sha1 = "f08cfad6b35eca1819721ee780d4772faf868ba7"
+lazy = true
+libc = "glibc"
+os = "linux"
+
+    [[nghttp3-extract_log.download]]
+    sha256 = "85aec75debfccaa0660b2ba2d2428d3395a5b8a852823e3644c75e83b009205e"
+    url = "https://github.com/JuliaBinaryWrappers/nghttp3_jll.jl/releases/download/nghttp3-v1.20.0/nghttp3-extract_log.v1.20.0.x86_64-linux-gnu.tar.gz"
+[[nghttp3-extract_log]]
+arch = "x86_64"
+git-tree-sha1 = "fc97bc3ba04c3a3ad6fc05b83c224aae6eda65f7"
+lazy = true
+libc = "glibc"
+os = "linux"
+sanitize = "memory"
+
+    [[nghttp3-extract_log.download]]
+    sha256 = "d727eff27b18db66c6a16b3d2cf53765552e557ff4a0adaa7ef9900cc11948de"
+    url = "https://github.com/JuliaBinaryWrappers/nghttp3_jll.jl/releases/download/nghttp3-v1.20.0/nghttp3-extract_log.v1.20.0.x86_64-linux-gnu-sanitize+memory.tar.gz"
+[[nghttp3-extract_log]]
+arch = "x86_64"
+git-tree-sha1 = "c708573b6782674973e924da2489bf7150a21ee7"
+lazy = true
+libc = "musl"
+os = "linux"
+
+    [[nghttp3-extract_log.download]]
+    sha256 = "33954faee7852e5fb418a96fa425607b3ac6d208f74e2733f0bdac39d7419dd1"
+    url = "https://github.com/JuliaBinaryWrappers/nghttp3_jll.jl/releases/download/nghttp3-v1.20.0/nghttp3-extract_log.v1.20.0.x86_64-linux-musl.tar.gz"
+[[nghttp3-extract_log]]
+arch = "x86_64"
+git-tree-sha1 = "0ac5cadf015b605990a5d4ed4a9e70f6f78c3e67"
+lazy = true
+os = "freebsd"
+os_version = "14.1.0"
+
+    [[nghttp3-extract_log.download]]
+    sha256 = "5789b34d470245fcb21e0493810b06b6e21356894d053fe942f33b00e9c3b4be"
+    url = "https://github.com/JuliaBinaryWrappers/nghttp3_jll.jl/releases/download/nghttp3-v1.20.0/nghttp3-extract_log.v1.20.0.x86_64-unknown-freebsd14.1.tar.gz"
+[[nghttp3-extract_log]]
+arch = "x86_64"
+git-tree-sha1 = "800fe0e3aac7cb2319e636f104b453cc99c2b65a"
+lazy = true
+libc = "msvcrt"
+os = "windows"
+
+    [[nghttp3-extract_log.download]]
+    sha256 = "1450d65bfe8df8ab48012166b8caabb5e80e5e650db13e38409dd778265608ce"
+    url = "https://github.com/JuliaBinaryWrappers/nghttp3_jll.jl/releases/download/nghttp3-v1.20.0/nghttp3-extract_log.v1.20.0.x86_64-w64-mingw32.tar.gz"

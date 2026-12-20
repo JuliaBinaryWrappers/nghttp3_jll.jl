@@ -1,0 +1,994 @@
+version = "1.20.0"
+format_version = "1.0"
+name = "nghttp3"
+julia_compat = "1.10"
+platform_augmentation_code = ""
+
+[[builds]]
+name = "nghttp3"
+platform = "x86_64-linux-gnu"
+deps = []
+lazy = "false"
+src_version = "1.20.0"
+
+    [builds.artifact]
+    treehash = "sha1:5d555d0aa622ceffd93bcab0989a55dddcdff3d3"
+
+        [[builds.artifact.download_sources]]
+        tarball_hash = "sha256:25f2ad004b1b5a82deafae8dff38e3b3a1308fc805b7859795553cd86c9eaf75"
+        url = "https://github.com/JuliaBinaryWrappers/nghttp3_jll.jl/releases/download/nghttp3-v1.20.0/nghttp3.v1.20.0.x86_64-linux-gnu.tar.gz"
+
+    [[builds.licenses]]
+    filename = "COPYING"
+    license_type = "MIT"
+    license_text = """The MIT License\n\nCopyright (c) 2019 nghttp3 contributors\n\nPermission is hereby granted, free of charge, to any person obtaining\na copy of this software and associated documentation files (the\n\"Software\"), to deal in the Software without restriction, including\nwithout limitation the rights to use, copy, modify, merge, publish,\ndistribute, sublicense, and/or sell copies of the Software, and to\npermit persons to whom the Software is furnished to do so, subject to\nthe following conditions:\n\nThe above copyright notice and this permission notice shall be\nincluded in all copies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND,\nEXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF\nMERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND\nNONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE\nLIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION\nOF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION\nWITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.\n"""
+    [[builds.licenses]]
+    filename = "sfparse-COPYING"
+    license_type = "MIT"
+    license_text = """The MIT License\n\nCopyright (c) 2023 sfparse contributors\n\nPermission is hereby granted, free of charge, to any person obtaining\na copy of this software and associated documentation files (the\n\"Software\"), to deal in the Software without restriction, including\nwithout limitation the rights to use, copy, modify, merge, publish,\ndistribute, sublicense, and/or sell copies of the Software, and to\npermit persons to whom the Software is furnished to do so, subject to\nthe following conditions:\n\nThe above copyright notice and this permission notice shall be\nincluded in all copies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND,\nEXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF\nMERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND\nNONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE\nLIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION\nOF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION\nWITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.\n"""
+
+    [[builds.products]]
+    flags = ["RTLD_DEEPBIND", "RTLD_LAZY"]
+    path = "lib/libnghttp3.so.9.10.0"
+    linkage = "dynamic"
+    type = "library"
+    name = "libnghttp3"
+    soname = "libnghttp3.so.9"
+    system_deps = ["c"]
+    deps = []
+
+    [builds.auxilliary_artifacts.extract_log]
+    treehash = "sha1:f08cfad6b35eca1819721ee780d4772faf868ba7"
+
+        [[builds.auxilliary_artifacts.extract_log.download_sources]]
+        tarball_hash = "sha256:85aec75debfccaa0660b2ba2d2428d3395a5b8a852823e3644c75e83b009205e"
+        url = "https://github.com/JuliaBinaryWrappers/nghttp3_jll.jl/releases/download/nghttp3-v1.20.0/nghttp3-extract_log.v1.20.0.x86_64-linux-gnu.tar.gz"
+
+    [builds.auxilliary_artifacts.build_log]
+    treehash = "sha1:2e151749cbf6d67145f0881517471bdaaa7c2ebc"
+
+        [[builds.auxilliary_artifacts.build_log.download_sources]]
+        tarball_hash = "sha256:d34ec3d95f8ce99d775caa03f8c7db6fc8e05c8ba5de96bf5269b73ed8161260"
+        url = "https://github.com/JuliaBinaryWrappers/nghttp3_jll.jl/releases/download/nghttp3-v1.20.0/nghttp3-build_log.v1.20.0.x86_64-linux-gnu.tar.gz"
+
+    [[builds.sources]]
+    treehash = "sha1:03d9a85da137c054874d61165e1c46fad5a6d212"
+    url = "https://github.com/ngtcp2/nghttp3/releases/download/v1.20.0/nghttp3-1.20.0.tar.xz"
+
+    [builds.callback_defs]
+[[builds]]
+name = "nghttp3"
+platform = "i686-linux-gnu"
+deps = []
+lazy = "false"
+src_version = "1.20.0"
+
+    [builds.artifact]
+    treehash = "sha1:c83a163d8be8e9b4a32b3769bd7e649d005999fd"
+
+        [[builds.artifact.download_sources]]
+        tarball_hash = "sha256:97cabb9a2900eed31c39aa6ab3d4967a4f348b05e34b29697673e0fc58f6c75d"
+        url = "https://github.com/JuliaBinaryWrappers/nghttp3_jll.jl/releases/download/nghttp3-v1.20.0/nghttp3.v1.20.0.i686-linux-gnu.tar.gz"
+
+    [[builds.licenses]]
+    filename = "COPYING"
+    license_type = "MIT"
+    license_text = """The MIT License\n\nCopyright (c) 2019 nghttp3 contributors\n\nPermission is hereby granted, free of charge, to any person obtaining\na copy of this software and associated documentation files (the\n\"Software\"), to deal in the Software without restriction, including\nwithout limitation the rights to use, copy, modify, merge, publish,\ndistribute, sublicense, and/or sell copies of the Software, and to\npermit persons to whom the Software is furnished to do so, subject to\nthe following conditions:\n\nThe above copyright notice and this permission notice shall be\nincluded in all copies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND,\nEXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF\nMERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND\nNONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE\nLIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION\nOF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION\nWITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.\n"""
+    [[builds.licenses]]
+    filename = "sfparse-COPYING"
+    license_type = "MIT"
+    license_text = """The MIT License\n\nCopyright (c) 2023 sfparse contributors\n\nPermission is hereby granted, free of charge, to any person obtaining\na copy of this software and associated documentation files (the\n\"Software\"), to deal in the Software without restriction, including\nwithout limitation the rights to use, copy, modify, merge, publish,\ndistribute, sublicense, and/or sell copies of the Software, and to\npermit persons to whom the Software is furnished to do so, subject to\nthe following conditions:\n\nThe above copyright notice and this permission notice shall be\nincluded in all copies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND,\nEXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF\nMERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND\nNONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE\nLIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION\nOF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION\nWITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.\n"""
+
+    [[builds.products]]
+    flags = ["RTLD_DEEPBIND", "RTLD_LAZY"]
+    path = "lib/libnghttp3.so.9.10.0"
+    linkage = "dynamic"
+    type = "library"
+    name = "libnghttp3"
+    soname = "libnghttp3.so.9"
+    system_deps = ["c"]
+    deps = []
+
+    [builds.auxilliary_artifacts.extract_log]
+    treehash = "sha1:0faf6a42648785a9a88ed1b4315d430c3834f869"
+
+        [[builds.auxilliary_artifacts.extract_log.download_sources]]
+        tarball_hash = "sha256:3220745514ccf95be030b4550f5d381a3487f8c5c6aee87eb50704c40ef65e90"
+        url = "https://github.com/JuliaBinaryWrappers/nghttp3_jll.jl/releases/download/nghttp3-v1.20.0/nghttp3-extract_log.v1.20.0.i686-linux-gnu.tar.gz"
+
+    [builds.auxilliary_artifacts.build_log]
+    treehash = "sha1:1f70f283c0e3dae97520ef1c520efc8132502e6a"
+
+        [[builds.auxilliary_artifacts.build_log.download_sources]]
+        tarball_hash = "sha256:e246d6634143b0d137c22409a9457c444cdead1785915fafddb8b2290b33b8ff"
+        url = "https://github.com/JuliaBinaryWrappers/nghttp3_jll.jl/releases/download/nghttp3-v1.20.0/nghttp3-build_log.v1.20.0.i686-linux-gnu.tar.gz"
+
+    [[builds.sources]]
+    treehash = "sha1:03d9a85da137c054874d61165e1c46fad5a6d212"
+    url = "https://github.com/ngtcp2/nghttp3/releases/download/v1.20.0/nghttp3-1.20.0.tar.xz"
+
+    [builds.callback_defs]
+[[builds]]
+name = "nghttp3"
+platform = "aarch64-linux-gnu"
+deps = []
+lazy = "false"
+src_version = "1.20.0"
+
+    [builds.artifact]
+    treehash = "sha1:b5b606e8f4bcc7ce94dd9b46069bd9285ee482be"
+
+        [[builds.artifact.download_sources]]
+        tarball_hash = "sha256:730408b8b23a0798a19730280ade900fb399063c9d39d1e6c8ffc04b62a7d7a1"
+        url = "https://github.com/JuliaBinaryWrappers/nghttp3_jll.jl/releases/download/nghttp3-v1.20.0/nghttp3.v1.20.0.aarch64-linux-gnu.tar.gz"
+
+    [[builds.licenses]]
+    filename = "COPYING"
+    license_type = "MIT"
+    license_text = """The MIT License\n\nCopyright (c) 2019 nghttp3 contributors\n\nPermission is hereby granted, free of charge, to any person obtaining\na copy of this software and associated documentation files (the\n\"Software\"), to deal in the Software without restriction, including\nwithout limitation the rights to use, copy, modify, merge, publish,\ndistribute, sublicense, and/or sell copies of the Software, and to\npermit persons to whom the Software is furnished to do so, subject to\nthe following conditions:\n\nThe above copyright notice and this permission notice shall be\nincluded in all copies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND,\nEXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF\nMERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND\nNONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE\nLIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION\nOF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION\nWITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.\n"""
+    [[builds.licenses]]
+    filename = "sfparse-COPYING"
+    license_type = "MIT"
+    license_text = """The MIT License\n\nCopyright (c) 2023 sfparse contributors\n\nPermission is hereby granted, free of charge, to any person obtaining\na copy of this software and associated documentation files (the\n\"Software\"), to deal in the Software without restriction, including\nwithout limitation the rights to use, copy, modify, merge, publish,\ndistribute, sublicense, and/or sell copies of the Software, and to\npermit persons to whom the Software is furnished to do so, subject to\nthe following conditions:\n\nThe above copyright notice and this permission notice shall be\nincluded in all copies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND,\nEXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF\nMERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND\nNONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE\nLIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION\nOF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION\nWITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.\n"""
+
+    [[builds.products]]
+    flags = ["RTLD_DEEPBIND", "RTLD_LAZY"]
+    path = "lib/libnghttp3.so.9.10.0"
+    linkage = "dynamic"
+    type = "library"
+    name = "libnghttp3"
+    soname = "libnghttp3.so.9"
+    system_deps = ["c"]
+    deps = []
+
+    [builds.auxilliary_artifacts.extract_log]
+    treehash = "sha1:3ddde271bcef5516dc328ed984d90a0270cde033"
+
+        [[builds.auxilliary_artifacts.extract_log.download_sources]]
+        tarball_hash = "sha256:99f4979ebe768df0ee6e1c87a900355ec854993d738f588727ec78b7bfba5112"
+        url = "https://github.com/JuliaBinaryWrappers/nghttp3_jll.jl/releases/download/nghttp3-v1.20.0/nghttp3-extract_log.v1.20.0.aarch64-linux-gnu.tar.gz"
+
+    [builds.auxilliary_artifacts.build_log]
+    treehash = "sha1:f67303be6d278b63bf76603ff019d2985063114f"
+
+        [[builds.auxilliary_artifacts.build_log.download_sources]]
+        tarball_hash = "sha256:723d68cc6deb9f585fddfdf469f94714a80eb2901567b879937df36bc79296ca"
+        url = "https://github.com/JuliaBinaryWrappers/nghttp3_jll.jl/releases/download/nghttp3-v1.20.0/nghttp3-build_log.v1.20.0.aarch64-linux-gnu.tar.gz"
+
+    [[builds.sources]]
+    treehash = "sha1:03d9a85da137c054874d61165e1c46fad5a6d212"
+    url = "https://github.com/ngtcp2/nghttp3/releases/download/v1.20.0/nghttp3-1.20.0.tar.xz"
+
+    [builds.callback_defs]
+[[builds]]
+name = "nghttp3"
+platform = "armv6l-linux-gnueabihf"
+deps = []
+lazy = "false"
+src_version = "1.20.0"
+
+    [builds.artifact]
+    treehash = "sha1:72f81310f636826876d7cc6389345a8fee11ca52"
+
+        [[builds.artifact.download_sources]]
+        tarball_hash = "sha256:781e0f1ea8a0c3e3799c41ca7992c539fb13f6b4e8e467b326ba39b7641edb4a"
+        url = "https://github.com/JuliaBinaryWrappers/nghttp3_jll.jl/releases/download/nghttp3-v1.20.0/nghttp3.v1.20.0.armv6l-linux-gnueabihf.tar.gz"
+
+    [[builds.licenses]]
+    filename = "COPYING"
+    license_type = "MIT"
+    license_text = """The MIT License\n\nCopyright (c) 2019 nghttp3 contributors\n\nPermission is hereby granted, free of charge, to any person obtaining\na copy of this software and associated documentation files (the\n\"Software\"), to deal in the Software without restriction, including\nwithout limitation the rights to use, copy, modify, merge, publish,\ndistribute, sublicense, and/or sell copies of the Software, and to\npermit persons to whom the Software is furnished to do so, subject to\nthe following conditions:\n\nThe above copyright notice and this permission notice shall be\nincluded in all copies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND,\nEXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF\nMERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND\nNONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE\nLIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION\nOF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION\nWITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.\n"""
+    [[builds.licenses]]
+    filename = "sfparse-COPYING"
+    license_type = "MIT"
+    license_text = """The MIT License\n\nCopyright (c) 2023 sfparse contributors\n\nPermission is hereby granted, free of charge, to any person obtaining\na copy of this software and associated documentation files (the\n\"Software\"), to deal in the Software without restriction, including\nwithout limitation the rights to use, copy, modify, merge, publish,\ndistribute, sublicense, and/or sell copies of the Software, and to\npermit persons to whom the Software is furnished to do so, subject to\nthe following conditions:\n\nThe above copyright notice and this permission notice shall be\nincluded in all copies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND,\nEXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF\nMERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND\nNONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE\nLIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION\nOF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION\nWITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.\n"""
+
+    [[builds.products]]
+    flags = ["RTLD_DEEPBIND", "RTLD_LAZY"]
+    path = "lib/libnghttp3.so.9.10.0"
+    linkage = "dynamic"
+    type = "library"
+    name = "libnghttp3"
+    soname = "libnghttp3.so.9"
+    system_deps = ["c"]
+    deps = []
+
+    [builds.auxilliary_artifacts.extract_log]
+    treehash = "sha1:7169ef2f9aff789aeb230a49b3ab60e072e61ab3"
+
+        [[builds.auxilliary_artifacts.extract_log.download_sources]]
+        tarball_hash = "sha256:c6eb2e7d772a41130d2c24bb7a49f19494362072b001a7589f67e42f61b79268"
+        url = "https://github.com/JuliaBinaryWrappers/nghttp3_jll.jl/releases/download/nghttp3-v1.20.0/nghttp3-extract_log.v1.20.0.armv6l-linux-gnueabihf.tar.gz"
+
+    [builds.auxilliary_artifacts.build_log]
+    treehash = "sha1:06d57e523e707e4beca5a18204ddde9bad92923d"
+
+        [[builds.auxilliary_artifacts.build_log.download_sources]]
+        tarball_hash = "sha256:e60a0b0da9e0da7c8524c5dbce88bb3d9f129249d857c8e1a55e2e0ed24a2b49"
+        url = "https://github.com/JuliaBinaryWrappers/nghttp3_jll.jl/releases/download/nghttp3-v1.20.0/nghttp3-build_log.v1.20.0.armv6l-linux-gnueabihf.tar.gz"
+
+    [[builds.sources]]
+    treehash = "sha1:03d9a85da137c054874d61165e1c46fad5a6d212"
+    url = "https://github.com/ngtcp2/nghttp3/releases/download/v1.20.0/nghttp3-1.20.0.tar.xz"
+
+    [builds.callback_defs]
+[[builds]]
+name = "nghttp3"
+platform = "armv7l-linux-gnueabihf"
+deps = []
+lazy = "false"
+src_version = "1.20.0"
+
+    [builds.artifact]
+    treehash = "sha1:1d8b884e2ac61c66227163824abbe9dc6fb21753"
+
+        [[builds.artifact.download_sources]]
+        tarball_hash = "sha256:0a634ac7196dafd99cff0d4acb4c06799fff2b61322e12bd36e46c58aebc9e3c"
+        url = "https://github.com/JuliaBinaryWrappers/nghttp3_jll.jl/releases/download/nghttp3-v1.20.0/nghttp3.v1.20.0.armv7l-linux-gnueabihf.tar.gz"
+
+    [[builds.licenses]]
+    filename = "COPYING"
+    license_type = "MIT"
+    license_text = """The MIT License\n\nCopyright (c) 2019 nghttp3 contributors\n\nPermission is hereby granted, free of charge, to any person obtaining\na copy of this software and associated documentation files (the\n\"Software\"), to deal in the Software without restriction, including\nwithout limitation the rights to use, copy, modify, merge, publish,\ndistribute, sublicense, and/or sell copies of the Software, and to\npermit persons to whom the Software is furnished to do so, subject to\nthe following conditions:\n\nThe above copyright notice and this permission notice shall be\nincluded in all copies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND,\nEXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF\nMERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND\nNONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE\nLIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION\nOF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION\nWITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.\n"""
+    [[builds.licenses]]
+    filename = "sfparse-COPYING"
+    license_type = "MIT"
+    license_text = """The MIT License\n\nCopyright (c) 2023 sfparse contributors\n\nPermission is hereby granted, free of charge, to any person obtaining\na copy of this software and associated documentation files (the\n\"Software\"), to deal in the Software without restriction, including\nwithout limitation the rights to use, copy, modify, merge, publish,\ndistribute, sublicense, and/or sell copies of the Software, and to\npermit persons to whom the Software is furnished to do so, subject to\nthe following conditions:\n\nThe above copyright notice and this permission notice shall be\nincluded in all copies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND,\nEXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF\nMERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND\nNONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE\nLIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION\nOF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION\nWITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.\n"""
+
+    [[builds.products]]
+    flags = ["RTLD_DEEPBIND", "RTLD_LAZY"]
+    path = "lib/libnghttp3.so.9.10.0"
+    linkage = "dynamic"
+    type = "library"
+    name = "libnghttp3"
+    soname = "libnghttp3.so.9"
+    system_deps = ["c"]
+    deps = []
+
+    [builds.auxilliary_artifacts.extract_log]
+    treehash = "sha1:0e4bd0709615e7d9a6a686f8d33f767c58c3fb65"
+
+        [[builds.auxilliary_artifacts.extract_log.download_sources]]
+        tarball_hash = "sha256:cdbae2da41f9861c3e9a3a8d3e5939872e59dd35f9ee9814ba6efacac69b5537"
+        url = "https://github.com/JuliaBinaryWrappers/nghttp3_jll.jl/releases/download/nghttp3-v1.20.0/nghttp3-extract_log.v1.20.0.armv7l-linux-gnueabihf.tar.gz"
+
+    [builds.auxilliary_artifacts.build_log]
+    treehash = "sha1:afca31c9e7d7502421638aa85addadc866a7180c"
+
+        [[builds.auxilliary_artifacts.build_log.download_sources]]
+        tarball_hash = "sha256:d2f885beab1a7745fc2c9de13a431d5e50d2267ca6f36c278c64a47e17224b79"
+        url = "https://github.com/JuliaBinaryWrappers/nghttp3_jll.jl/releases/download/nghttp3-v1.20.0/nghttp3-build_log.v1.20.0.armv7l-linux-gnueabihf.tar.gz"
+
+    [[builds.sources]]
+    treehash = "sha1:03d9a85da137c054874d61165e1c46fad5a6d212"
+    url = "https://github.com/ngtcp2/nghttp3/releases/download/v1.20.0/nghttp3-1.20.0.tar.xz"
+
+    [builds.callback_defs]
+[[builds]]
+name = "nghttp3"
+platform = "powerpc64le-linux-gnu"
+deps = []
+lazy = "false"
+src_version = "1.20.0"
+
+    [builds.artifact]
+    treehash = "sha1:03d9924642e64d97adc0f2bef31883e473774924"
+
+        [[builds.artifact.download_sources]]
+        tarball_hash = "sha256:5b53eaef979194c847deb4bb9480a1f80476753a39811342e7c7f72ba5b16a46"
+        url = "https://github.com/JuliaBinaryWrappers/nghttp3_jll.jl/releases/download/nghttp3-v1.20.0/nghttp3.v1.20.0.powerpc64le-linux-gnu.tar.gz"
+
+    [[builds.licenses]]
+    filename = "COPYING"
+    license_type = "MIT"
+    license_text = """The MIT License\n\nCopyright (c) 2019 nghttp3 contributors\n\nPermission is hereby granted, free of charge, to any person obtaining\na copy of this software and associated documentation files (the\n\"Software\"), to deal in the Software without restriction, including\nwithout limitation the rights to use, copy, modify, merge, publish,\ndistribute, sublicense, and/or sell copies of the Software, and to\npermit persons to whom the Software is furnished to do so, subject to\nthe following conditions:\n\nThe above copyright notice and this permission notice shall be\nincluded in all copies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND,\nEXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF\nMERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND\nNONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE\nLIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION\nOF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION\nWITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.\n"""
+    [[builds.licenses]]
+    filename = "sfparse-COPYING"
+    license_type = "MIT"
+    license_text = """The MIT License\n\nCopyright (c) 2023 sfparse contributors\n\nPermission is hereby granted, free of charge, to any person obtaining\na copy of this software and associated documentation files (the\n\"Software\"), to deal in the Software without restriction, including\nwithout limitation the rights to use, copy, modify, merge, publish,\ndistribute, sublicense, and/or sell copies of the Software, and to\npermit persons to whom the Software is furnished to do so, subject to\nthe following conditions:\n\nThe above copyright notice and this permission notice shall be\nincluded in all copies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND,\nEXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF\nMERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND\nNONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE\nLIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION\nOF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION\nWITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.\n"""
+
+    [[builds.products]]
+    flags = ["RTLD_DEEPBIND", "RTLD_LAZY"]
+    path = "lib/libnghttp3.so.9.10.0"
+    linkage = "dynamic"
+    type = "library"
+    name = "libnghttp3"
+    soname = "libnghttp3.so.9"
+    system_deps = ["c"]
+    deps = []
+
+    [builds.auxilliary_artifacts.extract_log]
+    treehash = "sha1:6119ea6c1c1dfa3a8604937d9861b71f86713572"
+
+        [[builds.auxilliary_artifacts.extract_log.download_sources]]
+        tarball_hash = "sha256:c8d7c58e47c19856b4053b44e570f2929aa5fd0b4ccda93aafd28dcaf00a8dda"
+        url = "https://github.com/JuliaBinaryWrappers/nghttp3_jll.jl/releases/download/nghttp3-v1.20.0/nghttp3-extract_log.v1.20.0.powerpc64le-linux-gnu.tar.gz"
+
+    [builds.auxilliary_artifacts.build_log]
+    treehash = "sha1:f9619f7391bf8a38bcc49146694cbea8e190d7c6"
+
+        [[builds.auxilliary_artifacts.build_log.download_sources]]
+        tarball_hash = "sha256:f88083ec9d75c3b7ba4b21026a6715b7fe90e703813b00a34f17cee0aea5ba2a"
+        url = "https://github.com/JuliaBinaryWrappers/nghttp3_jll.jl/releases/download/nghttp3-v1.20.0/nghttp3-build_log.v1.20.0.powerpc64le-linux-gnu.tar.gz"
+
+    [[builds.sources]]
+    treehash = "sha1:03d9a85da137c054874d61165e1c46fad5a6d212"
+    url = "https://github.com/ngtcp2/nghttp3/releases/download/v1.20.0/nghttp3-1.20.0.tar.xz"
+
+    [builds.callback_defs]
+[[builds]]
+name = "nghttp3"
+platform = "riscv64-linux-gnu"
+deps = []
+lazy = "false"
+src_version = "1.20.0"
+
+    [builds.artifact]
+    treehash = "sha1:d5f0307c80f2f26e063aac6c5e9603cacfbccd6b"
+
+        [[builds.artifact.download_sources]]
+        tarball_hash = "sha256:c4a64d531bf0e9db9027004e0296113455748be8dd8136d96d7026d644cc1d19"
+        url = "https://github.com/JuliaBinaryWrappers/nghttp3_jll.jl/releases/download/nghttp3-v1.20.0/nghttp3.v1.20.0.riscv64-linux-gnu.tar.gz"
+
+    [[builds.licenses]]
+    filename = "COPYING"
+    license_type = "MIT"
+    license_text = """The MIT License\n\nCopyright (c) 2019 nghttp3 contributors\n\nPermission is hereby granted, free of charge, to any person obtaining\na copy of this software and associated documentation files (the\n\"Software\"), to deal in the Software without restriction, including\nwithout limitation the rights to use, copy, modify, merge, publish,\ndistribute, sublicense, and/or sell copies of the Software, and to\npermit persons to whom the Software is furnished to do so, subject to\nthe following conditions:\n\nThe above copyright notice and this permission notice shall be\nincluded in all copies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND,\nEXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF\nMERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND\nNONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE\nLIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION\nOF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION\nWITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.\n"""
+    [[builds.licenses]]
+    filename = "sfparse-COPYING"
+    license_type = "MIT"
+    license_text = """The MIT License\n\nCopyright (c) 2023 sfparse contributors\n\nPermission is hereby granted, free of charge, to any person obtaining\na copy of this software and associated documentation files (the\n\"Software\"), to deal in the Software without restriction, including\nwithout limitation the rights to use, copy, modify, merge, publish,\ndistribute, sublicense, and/or sell copies of the Software, and to\npermit persons to whom the Software is furnished to do so, subject to\nthe following conditions:\n\nThe above copyright notice and this permission notice shall be\nincluded in all copies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND,\nEXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF\nMERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND\nNONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE\nLIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION\nOF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION\nWITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.\n"""
+
+    [[builds.products]]
+    flags = ["RTLD_DEEPBIND", "RTLD_LAZY"]
+    path = "lib/libnghttp3.so.9.10.0"
+    linkage = "dynamic"
+    type = "library"
+    name = "libnghttp3"
+    soname = "libnghttp3.so.9"
+    system_deps = ["c"]
+    deps = []
+
+    [builds.auxilliary_artifacts.extract_log]
+    treehash = "sha1:b7dc996d73e5f24b0d10a685cca7706c51b8109c"
+
+        [[builds.auxilliary_artifacts.extract_log.download_sources]]
+        tarball_hash = "sha256:ac478ff2c173061eb70a9a9c8e3ccbcc6e3ee77a76e5932ce0ecddf486fae675"
+        url = "https://github.com/JuliaBinaryWrappers/nghttp3_jll.jl/releases/download/nghttp3-v1.20.0/nghttp3-extract_log.v1.20.0.riscv64-linux-gnu.tar.gz"
+
+    [builds.auxilliary_artifacts.build_log]
+    treehash = "sha1:74a4b4fc83b459240408283f6f152391c6890805"
+
+        [[builds.auxilliary_artifacts.build_log.download_sources]]
+        tarball_hash = "sha256:87418ff777599e90b9e4512d77379e92c07c7c6e099f2cfd62dcf72e2ebc8af8"
+        url = "https://github.com/JuliaBinaryWrappers/nghttp3_jll.jl/releases/download/nghttp3-v1.20.0/nghttp3-build_log.v1.20.0.riscv64-linux-gnu.tar.gz"
+
+    [[builds.sources]]
+    treehash = "sha1:03d9a85da137c054874d61165e1c46fad5a6d212"
+    url = "https://github.com/ngtcp2/nghttp3/releases/download/v1.20.0/nghttp3-1.20.0.tar.xz"
+
+    [builds.callback_defs]
+[[builds]]
+name = "nghttp3"
+platform = "x86_64-linux-musl"
+deps = []
+lazy = "false"
+src_version = "1.20.0"
+
+    [builds.artifact]
+    treehash = "sha1:ada56059d1887483aa87385c6743bb846ddea850"
+
+        [[builds.artifact.download_sources]]
+        tarball_hash = "sha256:3167f1179055ed58c27e4f501b3c3b3653a46dac511cde8d90d2d8e76f5dba68"
+        url = "https://github.com/JuliaBinaryWrappers/nghttp3_jll.jl/releases/download/nghttp3-v1.20.0/nghttp3.v1.20.0.x86_64-linux-musl.tar.gz"
+
+    [[builds.licenses]]
+    filename = "COPYING"
+    license_type = "MIT"
+    license_text = """The MIT License\n\nCopyright (c) 2019 nghttp3 contributors\n\nPermission is hereby granted, free of charge, to any person obtaining\na copy of this software and associated documentation files (the\n\"Software\"), to deal in the Software without restriction, including\nwithout limitation the rights to use, copy, modify, merge, publish,\ndistribute, sublicense, and/or sell copies of the Software, and to\npermit persons to whom the Software is furnished to do so, subject to\nthe following conditions:\n\nThe above copyright notice and this permission notice shall be\nincluded in all copies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND,\nEXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF\nMERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND\nNONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE\nLIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION\nOF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION\nWITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.\n"""
+    [[builds.licenses]]
+    filename = "sfparse-COPYING"
+    license_type = "MIT"
+    license_text = """The MIT License\n\nCopyright (c) 2023 sfparse contributors\n\nPermission is hereby granted, free of charge, to any person obtaining\na copy of this software and associated documentation files (the\n\"Software\"), to deal in the Software without restriction, including\nwithout limitation the rights to use, copy, modify, merge, publish,\ndistribute, sublicense, and/or sell copies of the Software, and to\npermit persons to whom the Software is furnished to do so, subject to\nthe following conditions:\n\nThe above copyright notice and this permission notice shall be\nincluded in all copies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND,\nEXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF\nMERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND\nNONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE\nLIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION\nOF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION\nWITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.\n"""
+
+    [[builds.products]]
+    flags = ["RTLD_DEEPBIND", "RTLD_LAZY"]
+    path = "lib/libnghttp3.so.9.10.0"
+    linkage = "dynamic"
+    type = "library"
+    name = "libnghttp3"
+    soname = "libnghttp3.so.9"
+    system_deps = ["c"]
+    deps = []
+
+    [builds.auxilliary_artifacts.extract_log]
+    treehash = "sha1:c708573b6782674973e924da2489bf7150a21ee7"
+
+        [[builds.auxilliary_artifacts.extract_log.download_sources]]
+        tarball_hash = "sha256:33954faee7852e5fb418a96fa425607b3ac6d208f74e2733f0bdac39d7419dd1"
+        url = "https://github.com/JuliaBinaryWrappers/nghttp3_jll.jl/releases/download/nghttp3-v1.20.0/nghttp3-extract_log.v1.20.0.x86_64-linux-musl.tar.gz"
+
+    [builds.auxilliary_artifacts.build_log]
+    treehash = "sha1:3a1a5b436c12ec70268ed0de98c6019d78d49156"
+
+        [[builds.auxilliary_artifacts.build_log.download_sources]]
+        tarball_hash = "sha256:66d57f7a5b7d083ce11104630229ca844ae163b2757b1dc5ea14b092d48d46fe"
+        url = "https://github.com/JuliaBinaryWrappers/nghttp3_jll.jl/releases/download/nghttp3-v1.20.0/nghttp3-build_log.v1.20.0.x86_64-linux-musl.tar.gz"
+
+    [[builds.sources]]
+    treehash = "sha1:03d9a85da137c054874d61165e1c46fad5a6d212"
+    url = "https://github.com/ngtcp2/nghttp3/releases/download/v1.20.0/nghttp3-1.20.0.tar.xz"
+
+    [builds.callback_defs]
+[[builds]]
+name = "nghttp3"
+platform = "i686-linux-musl"
+deps = []
+lazy = "false"
+src_version = "1.20.0"
+
+    [builds.artifact]
+    treehash = "sha1:fdddc0ebfb0113039db60e06ce88cb35e148e54c"
+
+        [[builds.artifact.download_sources]]
+        tarball_hash = "sha256:a4b22583e371401f3ee37866adeeeb07847c80e850876e04f2d899bb4e0f877f"
+        url = "https://github.com/JuliaBinaryWrappers/nghttp3_jll.jl/releases/download/nghttp3-v1.20.0/nghttp3.v1.20.0.i686-linux-musl.tar.gz"
+
+    [[builds.licenses]]
+    filename = "COPYING"
+    license_type = "MIT"
+    license_text = """The MIT License\n\nCopyright (c) 2019 nghttp3 contributors\n\nPermission is hereby granted, free of charge, to any person obtaining\na copy of this software and associated documentation files (the\n\"Software\"), to deal in the Software without restriction, including\nwithout limitation the rights to use, copy, modify, merge, publish,\ndistribute, sublicense, and/or sell copies of the Software, and to\npermit persons to whom the Software is furnished to do so, subject to\nthe following conditions:\n\nThe above copyright notice and this permission notice shall be\nincluded in all copies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND,\nEXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF\nMERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND\nNONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE\nLIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION\nOF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION\nWITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.\n"""
+    [[builds.licenses]]
+    filename = "sfparse-COPYING"
+    license_type = "MIT"
+    license_text = """The MIT License\n\nCopyright (c) 2023 sfparse contributors\n\nPermission is hereby granted, free of charge, to any person obtaining\na copy of this software and associated documentation files (the\n\"Software\"), to deal in the Software without restriction, including\nwithout limitation the rights to use, copy, modify, merge, publish,\ndistribute, sublicense, and/or sell copies of the Software, and to\npermit persons to whom the Software is furnished to do so, subject to\nthe following conditions:\n\nThe above copyright notice and this permission notice shall be\nincluded in all copies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND,\nEXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF\nMERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND\nNONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE\nLIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION\nOF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION\nWITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.\n"""
+
+    [[builds.products]]
+    flags = ["RTLD_DEEPBIND", "RTLD_LAZY"]
+    path = "lib/libnghttp3.so.9.10.0"
+    linkage = "dynamic"
+    type = "library"
+    name = "libnghttp3"
+    soname = "libnghttp3.so.9"
+    system_deps = ["c"]
+    deps = []
+
+    [builds.auxilliary_artifacts.extract_log]
+    treehash = "sha1:e939def2d74e8784e126f723afe105c6626dd314"
+
+        [[builds.auxilliary_artifacts.extract_log.download_sources]]
+        tarball_hash = "sha256:96dd53231f21d6445e607ee182d0fdd5075b3ebb492ead6c1b0e24c71d45811c"
+        url = "https://github.com/JuliaBinaryWrappers/nghttp3_jll.jl/releases/download/nghttp3-v1.20.0/nghttp3-extract_log.v1.20.0.i686-linux-musl.tar.gz"
+
+    [builds.auxilliary_artifacts.build_log]
+    treehash = "sha1:85b686bbd5a7a9ff572da951206791b0ee32d206"
+
+        [[builds.auxilliary_artifacts.build_log.download_sources]]
+        tarball_hash = "sha256:333a8bf302472adc4d53d654dd323c7928ed4094b6911fd848afbf5f99f0ce8f"
+        url = "https://github.com/JuliaBinaryWrappers/nghttp3_jll.jl/releases/download/nghttp3-v1.20.0/nghttp3-build_log.v1.20.0.i686-linux-musl.tar.gz"
+
+    [[builds.sources]]
+    treehash = "sha1:03d9a85da137c054874d61165e1c46fad5a6d212"
+    url = "https://github.com/ngtcp2/nghttp3/releases/download/v1.20.0/nghttp3-1.20.0.tar.xz"
+
+    [builds.callback_defs]
+[[builds]]
+name = "nghttp3"
+platform = "aarch64-linux-musl"
+deps = []
+lazy = "false"
+src_version = "1.20.0"
+
+    [builds.artifact]
+    treehash = "sha1:5cf2e567933dcb8f9d20d02df774ab07677e3e80"
+
+        [[builds.artifact.download_sources]]
+        tarball_hash = "sha256:a7dd6f236ed74c6850887b2af82c7410e4635dc7f76a8d4547e09a1232052675"
+        url = "https://github.com/JuliaBinaryWrappers/nghttp3_jll.jl/releases/download/nghttp3-v1.20.0/nghttp3.v1.20.0.aarch64-linux-musl.tar.gz"
+
+    [[builds.licenses]]
+    filename = "COPYING"
+    license_type = "MIT"
+    license_text = """The MIT License\n\nCopyright (c) 2019 nghttp3 contributors\n\nPermission is hereby granted, free of charge, to any person obtaining\na copy of this software and associated documentation files (the\n\"Software\"), to deal in the Software without restriction, including\nwithout limitation the rights to use, copy, modify, merge, publish,\ndistribute, sublicense, and/or sell copies of the Software, and to\npermit persons to whom the Software is furnished to do so, subject to\nthe following conditions:\n\nThe above copyright notice and this permission notice shall be\nincluded in all copies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND,\nEXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF\nMERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND\nNONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE\nLIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION\nOF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION\nWITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.\n"""
+    [[builds.licenses]]
+    filename = "sfparse-COPYING"
+    license_type = "MIT"
+    license_text = """The MIT License\n\nCopyright (c) 2023 sfparse contributors\n\nPermission is hereby granted, free of charge, to any person obtaining\na copy of this software and associated documentation files (the\n\"Software\"), to deal in the Software without restriction, including\nwithout limitation the rights to use, copy, modify, merge, publish,\ndistribute, sublicense, and/or sell copies of the Software, and to\npermit persons to whom the Software is furnished to do so, subject to\nthe following conditions:\n\nThe above copyright notice and this permission notice shall be\nincluded in all copies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND,\nEXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF\nMERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND\nNONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE\nLIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION\nOF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION\nWITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.\n"""
+
+    [[builds.products]]
+    flags = ["RTLD_DEEPBIND", "RTLD_LAZY"]
+    path = "lib/libnghttp3.so.9.10.0"
+    linkage = "dynamic"
+    type = "library"
+    name = "libnghttp3"
+    soname = "libnghttp3.so.9"
+    system_deps = ["c"]
+    deps = []
+
+    [builds.auxilliary_artifacts.extract_log]
+    treehash = "sha1:1e77e75f47130e6f666a1048dce8e1c7928f84ce"
+
+        [[builds.auxilliary_artifacts.extract_log.download_sources]]
+        tarball_hash = "sha256:2354762ff580c5c42d94adcec15cddb1884bbc5350a78af2d318e079109ba2ec"
+        url = "https://github.com/JuliaBinaryWrappers/nghttp3_jll.jl/releases/download/nghttp3-v1.20.0/nghttp3-extract_log.v1.20.0.aarch64-linux-musl.tar.gz"
+
+    [builds.auxilliary_artifacts.build_log]
+    treehash = "sha1:5e70385e7055a62d8eabe40686b5e1135e58af87"
+
+        [[builds.auxilliary_artifacts.build_log.download_sources]]
+        tarball_hash = "sha256:d8c185fff76b99e3365abf52a71b9c947e8c30c77f2582cd23eb5c97307ece55"
+        url = "https://github.com/JuliaBinaryWrappers/nghttp3_jll.jl/releases/download/nghttp3-v1.20.0/nghttp3-build_log.v1.20.0.aarch64-linux-musl.tar.gz"
+
+    [[builds.sources]]
+    treehash = "sha1:03d9a85da137c054874d61165e1c46fad5a6d212"
+    url = "https://github.com/ngtcp2/nghttp3/releases/download/v1.20.0/nghttp3-1.20.0.tar.xz"
+
+    [builds.callback_defs]
+[[builds]]
+name = "nghttp3"
+platform = "armv6l-linux-musleabihf"
+deps = []
+lazy = "false"
+src_version = "1.20.0"
+
+    [builds.artifact]
+    treehash = "sha1:b6ed61b71de583dcda29a52a4e6dd84ce1cbb7f9"
+
+        [[builds.artifact.download_sources]]
+        tarball_hash = "sha256:3e3f0fe6afda1f23a316eabe4aac0b24a02c8e8340f158a9756bf1d1fa4bfb80"
+        url = "https://github.com/JuliaBinaryWrappers/nghttp3_jll.jl/releases/download/nghttp3-v1.20.0/nghttp3.v1.20.0.armv6l-linux-musleabihf.tar.gz"
+
+    [[builds.licenses]]
+    filename = "COPYING"
+    license_type = "MIT"
+    license_text = """The MIT License\n\nCopyright (c) 2019 nghttp3 contributors\n\nPermission is hereby granted, free of charge, to any person obtaining\na copy of this software and associated documentation files (the\n\"Software\"), to deal in the Software without restriction, including\nwithout limitation the rights to use, copy, modify, merge, publish,\ndistribute, sublicense, and/or sell copies of the Software, and to\npermit persons to whom the Software is furnished to do so, subject to\nthe following conditions:\n\nThe above copyright notice and this permission notice shall be\nincluded in all copies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND,\nEXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF\nMERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND\nNONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE\nLIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION\nOF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION\nWITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.\n"""
+    [[builds.licenses]]
+    filename = "sfparse-COPYING"
+    license_type = "MIT"
+    license_text = """The MIT License\n\nCopyright (c) 2023 sfparse contributors\n\nPermission is hereby granted, free of charge, to any person obtaining\na copy of this software and associated documentation files (the\n\"Software\"), to deal in the Software without restriction, including\nwithout limitation the rights to use, copy, modify, merge, publish,\ndistribute, sublicense, and/or sell copies of the Software, and to\npermit persons to whom the Software is furnished to do so, subject to\nthe following conditions:\n\nThe above copyright notice and this permission notice shall be\nincluded in all copies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND,\nEXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF\nMERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND\nNONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE\nLIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION\nOF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION\nWITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.\n"""
+
+    [[builds.products]]
+    flags = ["RTLD_DEEPBIND", "RTLD_LAZY"]
+    path = "lib/libnghttp3.so.9.10.0"
+    linkage = "dynamic"
+    type = "library"
+    name = "libnghttp3"
+    soname = "libnghttp3.so.9"
+    system_deps = ["c"]
+    deps = []
+
+    [builds.auxilliary_artifacts.extract_log]
+    treehash = "sha1:e28497b3f3878350e8616b9d527c070b4a683702"
+
+        [[builds.auxilliary_artifacts.extract_log.download_sources]]
+        tarball_hash = "sha256:39259eae3a30455c336d09c970a0762459deff6d7fc51a22e614852fe82e888e"
+        url = "https://github.com/JuliaBinaryWrappers/nghttp3_jll.jl/releases/download/nghttp3-v1.20.0/nghttp3-extract_log.v1.20.0.armv6l-linux-musleabihf.tar.gz"
+
+    [builds.auxilliary_artifacts.build_log]
+    treehash = "sha1:460ac9b6f2ad8bb3ab7c537cfe8006c80b4085e7"
+
+        [[builds.auxilliary_artifacts.build_log.download_sources]]
+        tarball_hash = "sha256:c3c99df3529ee60c5401ebf0d6da60a23c0e578bc0999d2c910dfe821293a187"
+        url = "https://github.com/JuliaBinaryWrappers/nghttp3_jll.jl/releases/download/nghttp3-v1.20.0/nghttp3-build_log.v1.20.0.armv6l-linux-musleabihf.tar.gz"
+
+    [[builds.sources]]
+    treehash = "sha1:03d9a85da137c054874d61165e1c46fad5a6d212"
+    url = "https://github.com/ngtcp2/nghttp3/releases/download/v1.20.0/nghttp3-1.20.0.tar.xz"
+
+    [builds.callback_defs]
+[[builds]]
+name = "nghttp3"
+platform = "armv7l-linux-musleabihf"
+deps = []
+lazy = "false"
+src_version = "1.20.0"
+
+    [builds.artifact]
+    treehash = "sha1:a1a3fe833b2269bb8fe21349bc00b10810fb0b34"
+
+        [[builds.artifact.download_sources]]
+        tarball_hash = "sha256:8532da80651f81800e233101bf762a049c822cd604094223e37ab9b48efa5437"
+        url = "https://github.com/JuliaBinaryWrappers/nghttp3_jll.jl/releases/download/nghttp3-v1.20.0/nghttp3.v1.20.0.armv7l-linux-musleabihf.tar.gz"
+
+    [[builds.licenses]]
+    filename = "COPYING"
+    license_type = "MIT"
+    license_text = """The MIT License\n\nCopyright (c) 2019 nghttp3 contributors\n\nPermission is hereby granted, free of charge, to any person obtaining\na copy of this software and associated documentation files (the\n\"Software\"), to deal in the Software without restriction, including\nwithout limitation the rights to use, copy, modify, merge, publish,\ndistribute, sublicense, and/or sell copies of the Software, and to\npermit persons to whom the Software is furnished to do so, subject to\nthe following conditions:\n\nThe above copyright notice and this permission notice shall be\nincluded in all copies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND,\nEXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF\nMERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND\nNONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE\nLIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION\nOF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION\nWITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.\n"""
+    [[builds.licenses]]
+    filename = "sfparse-COPYING"
+    license_type = "MIT"
+    license_text = """The MIT License\n\nCopyright (c) 2023 sfparse contributors\n\nPermission is hereby granted, free of charge, to any person obtaining\na copy of this software and associated documentation files (the\n\"Software\"), to deal in the Software without restriction, including\nwithout limitation the rights to use, copy, modify, merge, publish,\ndistribute, sublicense, and/or sell copies of the Software, and to\npermit persons to whom the Software is furnished to do so, subject to\nthe following conditions:\n\nThe above copyright notice and this permission notice shall be\nincluded in all copies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND,\nEXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF\nMERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND\nNONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE\nLIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION\nOF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION\nWITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.\n"""
+
+    [[builds.products]]
+    flags = ["RTLD_DEEPBIND", "RTLD_LAZY"]
+    path = "lib/libnghttp3.so.9.10.0"
+    linkage = "dynamic"
+    type = "library"
+    name = "libnghttp3"
+    soname = "libnghttp3.so.9"
+    system_deps = ["c"]
+    deps = []
+
+    [builds.auxilliary_artifacts.extract_log]
+    treehash = "sha1:a9671c8a951af1035d507266a147427ec6fc8441"
+
+        [[builds.auxilliary_artifacts.extract_log.download_sources]]
+        tarball_hash = "sha256:4ce3dd7a4431a376a0d381b0151be2ef344ba392affb38a066f9eb8ca9d37ab9"
+        url = "https://github.com/JuliaBinaryWrappers/nghttp3_jll.jl/releases/download/nghttp3-v1.20.0/nghttp3-extract_log.v1.20.0.armv7l-linux-musleabihf.tar.gz"
+
+    [builds.auxilliary_artifacts.build_log]
+    treehash = "sha1:9079716d540f2f6898dcce1d4297efdf5b9b1174"
+
+        [[builds.auxilliary_artifacts.build_log.download_sources]]
+        tarball_hash = "sha256:94fb79a28c927ef7b0766756334a293619671e3e5c779ab2d943b3ae7a247424"
+        url = "https://github.com/JuliaBinaryWrappers/nghttp3_jll.jl/releases/download/nghttp3-v1.20.0/nghttp3-build_log.v1.20.0.armv7l-linux-musleabihf.tar.gz"
+
+    [[builds.sources]]
+    treehash = "sha1:03d9a85da137c054874d61165e1c46fad5a6d212"
+    url = "https://github.com/ngtcp2/nghttp3/releases/download/v1.20.0/nghttp3-1.20.0.tar.xz"
+
+    [builds.callback_defs]
+[[builds]]
+name = "nghttp3"
+platform = "x86_64-w64-mingw32"
+deps = []
+lazy = "false"
+src_version = "1.20.0"
+
+    [builds.artifact]
+    treehash = "sha1:5c07c708ad76b2ffa3f293266f1c9a0b866191b5"
+
+        [[builds.artifact.download_sources]]
+        tarball_hash = "sha256:cb332e1f32ec8d233a65d8c1efede47646dd1898f009b9726e40fe0f15312ce3"
+        url = "https://github.com/JuliaBinaryWrappers/nghttp3_jll.jl/releases/download/nghttp3-v1.20.0/nghttp3.v1.20.0.x86_64-w64-mingw32.tar.gz"
+
+    [[builds.licenses]]
+    filename = "COPYING"
+    license_type = "MIT"
+    license_text = """The MIT License\n\nCopyright (c) 2019 nghttp3 contributors\n\nPermission is hereby granted, free of charge, to any person obtaining\na copy of this software and associated documentation files (the\n\"Software\"), to deal in the Software without restriction, including\nwithout limitation the rights to use, copy, modify, merge, publish,\ndistribute, sublicense, and/or sell copies of the Software, and to\npermit persons to whom the Software is furnished to do so, subject to\nthe following conditions:\n\nThe above copyright notice and this permission notice shall be\nincluded in all copies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND,\nEXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF\nMERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND\nNONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE\nLIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION\nOF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION\nWITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.\n"""
+    [[builds.licenses]]
+    filename = "sfparse-COPYING"
+    license_type = "MIT"
+    license_text = """The MIT License\n\nCopyright (c) 2023 sfparse contributors\n\nPermission is hereby granted, free of charge, to any person obtaining\na copy of this software and associated documentation files (the\n\"Software\"), to deal in the Software without restriction, including\nwithout limitation the rights to use, copy, modify, merge, publish,\ndistribute, sublicense, and/or sell copies of the Software, and to\npermit persons to whom the Software is furnished to do so, subject to\nthe following conditions:\n\nThe above copyright notice and this permission notice shall be\nincluded in all copies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND,\nEXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF\nMERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND\nNONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE\nLIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION\nOF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION\nWITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.\n"""
+
+    [[builds.products]]
+    flags = ["RTLD_DEEPBIND", "RTLD_LAZY"]
+    path = "bin/libnghttp3-9.dll"
+    linkage = "dynamic"
+    type = "library"
+    name = "libnghttp3"
+    soname = "libnghttp3-9.dll"
+    system_deps = ["kernel32", "msvcrt"]
+    deps = []
+
+    [builds.auxilliary_artifacts.extract_log]
+    treehash = "sha1:800fe0e3aac7cb2319e636f104b453cc99c2b65a"
+
+        [[builds.auxilliary_artifacts.extract_log.download_sources]]
+        tarball_hash = "sha256:1450d65bfe8df8ab48012166b8caabb5e80e5e650db13e38409dd778265608ce"
+        url = "https://github.com/JuliaBinaryWrappers/nghttp3_jll.jl/releases/download/nghttp3-v1.20.0/nghttp3-extract_log.v1.20.0.x86_64-w64-mingw32.tar.gz"
+
+    [builds.auxilliary_artifacts.build_log]
+    treehash = "sha1:36ba11ab239f704f5fc8d4317575359868dd7f56"
+
+        [[builds.auxilliary_artifacts.build_log.download_sources]]
+        tarball_hash = "sha256:0020dfeae75046716c5e0321646b40eee5200b50f8bb1e1205da337d10e4d75f"
+        url = "https://github.com/JuliaBinaryWrappers/nghttp3_jll.jl/releases/download/nghttp3-v1.20.0/nghttp3-build_log.v1.20.0.x86_64-w64-mingw32.tar.gz"
+
+    [[builds.sources]]
+    treehash = "sha1:03d9a85da137c054874d61165e1c46fad5a6d212"
+    url = "https://github.com/ngtcp2/nghttp3/releases/download/v1.20.0/nghttp3-1.20.0.tar.xz"
+
+    [builds.callback_defs]
+[[builds]]
+name = "nghttp3"
+platform = "i686-w64-mingw32"
+deps = []
+lazy = "false"
+src_version = "1.20.0"
+
+    [builds.artifact]
+    treehash = "sha1:23c1bf1b6532984b19f77cba7b8a57c984a48a2e"
+
+        [[builds.artifact.download_sources]]
+        tarball_hash = "sha256:cf20ef7b7420c5d1775f12c9a3809e6c61cc921cad12439ee3fdb1e9a49c291d"
+        url = "https://github.com/JuliaBinaryWrappers/nghttp3_jll.jl/releases/download/nghttp3-v1.20.0/nghttp3.v1.20.0.i686-w64-mingw32.tar.gz"
+
+    [[builds.licenses]]
+    filename = "COPYING"
+    license_type = "MIT"
+    license_text = """The MIT License\n\nCopyright (c) 2019 nghttp3 contributors\n\nPermission is hereby granted, free of charge, to any person obtaining\na copy of this software and associated documentation files (the\n\"Software\"), to deal in the Software without restriction, including\nwithout limitation the rights to use, copy, modify, merge, publish,\ndistribute, sublicense, and/or sell copies of the Software, and to\npermit persons to whom the Software is furnished to do so, subject to\nthe following conditions:\n\nThe above copyright notice and this permission notice shall be\nincluded in all copies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND,\nEXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF\nMERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND\nNONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE\nLIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION\nOF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION\nWITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.\n"""
+    [[builds.licenses]]
+    filename = "sfparse-COPYING"
+    license_type = "MIT"
+    license_text = """The MIT License\n\nCopyright (c) 2023 sfparse contributors\n\nPermission is hereby granted, free of charge, to any person obtaining\na copy of this software and associated documentation files (the\n\"Software\"), to deal in the Software without restriction, including\nwithout limitation the rights to use, copy, modify, merge, publish,\ndistribute, sublicense, and/or sell copies of the Software, and to\npermit persons to whom the Software is furnished to do so, subject to\nthe following conditions:\n\nThe above copyright notice and this permission notice shall be\nincluded in all copies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND,\nEXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF\nMERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND\nNONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE\nLIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION\nOF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION\nWITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.\n"""
+
+    [[builds.products]]
+    flags = ["RTLD_DEEPBIND", "RTLD_LAZY"]
+    path = "bin/libnghttp3-9.dll"
+    linkage = "dynamic"
+    type = "library"
+    name = "libnghttp3"
+    soname = "libnghttp3-9.dll"
+    system_deps = ["gcc_s", "kernel32", "msvcrt"]
+    deps = []
+
+    [builds.auxilliary_artifacts.extract_log]
+    treehash = "sha1:ef2a16df19f0751bbe43228b0dae19981d63c166"
+
+        [[builds.auxilliary_artifacts.extract_log.download_sources]]
+        tarball_hash = "sha256:2937df326c1fe3f397f95d771e70ee2dea0da168f1c94744a51b8a8051671117"
+        url = "https://github.com/JuliaBinaryWrappers/nghttp3_jll.jl/releases/download/nghttp3-v1.20.0/nghttp3-extract_log.v1.20.0.i686-w64-mingw32.tar.gz"
+
+    [builds.auxilliary_artifacts.build_log]
+    treehash = "sha1:c0149bd4e51589f471eec43fc81802d09fa35e53"
+
+        [[builds.auxilliary_artifacts.build_log.download_sources]]
+        tarball_hash = "sha256:c59cfca3088e1aab538a4ebc71ad8fe9a1ba4f75199bb419c6545db613ef5f29"
+        url = "https://github.com/JuliaBinaryWrappers/nghttp3_jll.jl/releases/download/nghttp3-v1.20.0/nghttp3-build_log.v1.20.0.i686-w64-mingw32.tar.gz"
+
+    [[builds.sources]]
+    treehash = "sha1:03d9a85da137c054874d61165e1c46fad5a6d212"
+    url = "https://github.com/ngtcp2/nghttp3/releases/download/v1.20.0/nghttp3-1.20.0.tar.xz"
+
+    [builds.callback_defs]
+[[builds]]
+name = "nghttp3"
+platform = "x86_64-apple-darwin14"
+deps = []
+lazy = "false"
+src_version = "1.20.0"
+
+    [builds.artifact]
+    treehash = "sha1:55527ec77a11af42980defa0462a43514c303e0c"
+
+        [[builds.artifact.download_sources]]
+        tarball_hash = "sha256:b5a1e6caddccc24572148754a85884e23e553521476e43bc77e109ad4e93f57b"
+        url = "https://github.com/JuliaBinaryWrappers/nghttp3_jll.jl/releases/download/nghttp3-v1.20.0/nghttp3.v1.20.0.x86_64-apple-darwin14.tar.gz"
+
+    [[builds.licenses]]
+    filename = "COPYING"
+    license_type = "MIT"
+    license_text = """The MIT License\n\nCopyright (c) 2019 nghttp3 contributors\n\nPermission is hereby granted, free of charge, to any person obtaining\na copy of this software and associated documentation files (the\n\"Software\"), to deal in the Software without restriction, including\nwithout limitation the rights to use, copy, modify, merge, publish,\ndistribute, sublicense, and/or sell copies of the Software, and to\npermit persons to whom the Software is furnished to do so, subject to\nthe following conditions:\n\nThe above copyright notice and this permission notice shall be\nincluded in all copies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND,\nEXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF\nMERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND\nNONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE\nLIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION\nOF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION\nWITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.\n"""
+    [[builds.licenses]]
+    filename = "sfparse-COPYING"
+    license_type = "MIT"
+    license_text = """The MIT License\n\nCopyright (c) 2023 sfparse contributors\n\nPermission is hereby granted, free of charge, to any person obtaining\na copy of this software and associated documentation files (the\n\"Software\"), to deal in the Software without restriction, including\nwithout limitation the rights to use, copy, modify, merge, publish,\ndistribute, sublicense, and/or sell copies of the Software, and to\npermit persons to whom the Software is furnished to do so, subject to\nthe following conditions:\n\nThe above copyright notice and this permission notice shall be\nincluded in all copies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND,\nEXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF\nMERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND\nNONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE\nLIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION\nOF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION\nWITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.\n"""
+
+    [[builds.products]]
+    flags = ["RTLD_DEEPBIND", "RTLD_LAZY"]
+    path = "lib/libnghttp3.9.dylib"
+    linkage = "dynamic"
+    type = "library"
+    name = "libnghttp3"
+    soname = "@rpath/libnghttp3.9.dylib"
+    system_deps = ["System"]
+    deps = []
+
+    [builds.auxilliary_artifacts.extract_log]
+    treehash = "sha1:81c44d3b528d863914d8746825979c321ed9225d"
+
+        [[builds.auxilliary_artifacts.extract_log.download_sources]]
+        tarball_hash = "sha256:638fcf04fb5e8e2a3871e0746734a6e3e59791bddc0086ffb825cefa7aa8442a"
+        url = "https://github.com/JuliaBinaryWrappers/nghttp3_jll.jl/releases/download/nghttp3-v1.20.0/nghttp3-extract_log.v1.20.0.x86_64-apple-darwin14.tar.gz"
+
+    [builds.auxilliary_artifacts.build_log]
+    treehash = "sha1:26a0321c45d734e40fee084e61d3c9c9a606480c"
+
+        [[builds.auxilliary_artifacts.build_log.download_sources]]
+        tarball_hash = "sha256:054e2d470c68e276ae338c129e726466ad55961f4395fce03c1af54be13a5e99"
+        url = "https://github.com/JuliaBinaryWrappers/nghttp3_jll.jl/releases/download/nghttp3-v1.20.0/nghttp3-build_log.v1.20.0.x86_64-apple-darwin14.tar.gz"
+
+    [[builds.sources]]
+    treehash = "sha1:03d9a85da137c054874d61165e1c46fad5a6d212"
+    url = "https://github.com/ngtcp2/nghttp3/releases/download/v1.20.0/nghttp3-1.20.0.tar.xz"
+
+    [builds.callback_defs]
+[[builds]]
+name = "nghttp3"
+platform = "aarch64-apple-darwin20"
+deps = []
+lazy = "false"
+src_version = "1.20.0"
+
+    [builds.artifact]
+    treehash = "sha1:9165f2eff61ebba9b03446b32b8ddd5c53aa9584"
+
+        [[builds.artifact.download_sources]]
+        tarball_hash = "sha256:42bc765a68a4fc25e2b2af902441688eff470dc8dfd15a256e05ae11a6dca7f6"
+        url = "https://github.com/JuliaBinaryWrappers/nghttp3_jll.jl/releases/download/nghttp3-v1.20.0/nghttp3.v1.20.0.aarch64-apple-darwin20.tar.gz"
+
+    [[builds.licenses]]
+    filename = "COPYING"
+    license_type = "MIT"
+    license_text = """The MIT License\n\nCopyright (c) 2019 nghttp3 contributors\n\nPermission is hereby granted, free of charge, to any person obtaining\na copy of this software and associated documentation files (the\n\"Software\"), to deal in the Software without restriction, including\nwithout limitation the rights to use, copy, modify, merge, publish,\ndistribute, sublicense, and/or sell copies of the Software, and to\npermit persons to whom the Software is furnished to do so, subject to\nthe following conditions:\n\nThe above copyright notice and this permission notice shall be\nincluded in all copies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND,\nEXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF\nMERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND\nNONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE\nLIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION\nOF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION\nWITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.\n"""
+    [[builds.licenses]]
+    filename = "sfparse-COPYING"
+    license_type = "MIT"
+    license_text = """The MIT License\n\nCopyright (c) 2023 sfparse contributors\n\nPermission is hereby granted, free of charge, to any person obtaining\na copy of this software and associated documentation files (the\n\"Software\"), to deal in the Software without restriction, including\nwithout limitation the rights to use, copy, modify, merge, publish,\ndistribute, sublicense, and/or sell copies of the Software, and to\npermit persons to whom the Software is furnished to do so, subject to\nthe following conditions:\n\nThe above copyright notice and this permission notice shall be\nincluded in all copies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND,\nEXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF\nMERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND\nNONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE\nLIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION\nOF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION\nWITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.\n"""
+
+    [[builds.products]]
+    flags = ["RTLD_DEEPBIND", "RTLD_LAZY"]
+    path = "lib/libnghttp3.9.dylib"
+    linkage = "dynamic"
+    type = "library"
+    name = "libnghttp3"
+    soname = "@rpath/libnghttp3.9.dylib"
+    system_deps = ["System"]
+    deps = []
+
+    [builds.auxilliary_artifacts.extract_log]
+    treehash = "sha1:53edb327b47611e6ac01c6f1de34c371f570e867"
+
+        [[builds.auxilliary_artifacts.extract_log.download_sources]]
+        tarball_hash = "sha256:f2200b4d4be4844514edf489f32177080bd0150c619ca56644d6007f88bace83"
+        url = "https://github.com/JuliaBinaryWrappers/nghttp3_jll.jl/releases/download/nghttp3-v1.20.0/nghttp3-extract_log.v1.20.0.aarch64-apple-darwin20.tar.gz"
+
+    [builds.auxilliary_artifacts.build_log]
+    treehash = "sha1:755947188c9fc9fc738aebb13eebaef5432f87c9"
+
+        [[builds.auxilliary_artifacts.build_log.download_sources]]
+        tarball_hash = "sha256:6ab006db0bb82ec1e5d74813c33d8ae924e324616ff90dc1e13c2d2cc6f90a0e"
+        url = "https://github.com/JuliaBinaryWrappers/nghttp3_jll.jl/releases/download/nghttp3-v1.20.0/nghttp3-build_log.v1.20.0.aarch64-apple-darwin20.tar.gz"
+
+    [[builds.sources]]
+    treehash = "sha1:03d9a85da137c054874d61165e1c46fad5a6d212"
+    url = "https://github.com/ngtcp2/nghttp3/releases/download/v1.20.0/nghttp3-1.20.0.tar.xz"
+
+    [builds.callback_defs]
+[[builds]]
+name = "nghttp3"
+platform = "x86_64-unknown-freebsd14.1"
+deps = []
+lazy = "false"
+src_version = "1.20.0"
+
+    [builds.artifact]
+    treehash = "sha1:eec9ce7d00ffdb8d9be5256d9ee384f2c5df6c99"
+
+        [[builds.artifact.download_sources]]
+        tarball_hash = "sha256:c5461a306f996842e7952db7e67842e3422744f335e0d9d25b24bd0d65265d48"
+        url = "https://github.com/JuliaBinaryWrappers/nghttp3_jll.jl/releases/download/nghttp3-v1.20.0/nghttp3.v1.20.0.x86_64-unknown-freebsd14.1.tar.gz"
+
+    [[builds.licenses]]
+    filename = "COPYING"
+    license_type = "MIT"
+    license_text = """The MIT License\n\nCopyright (c) 2019 nghttp3 contributors\n\nPermission is hereby granted, free of charge, to any person obtaining\na copy of this software and associated documentation files (the\n\"Software\"), to deal in the Software without restriction, including\nwithout limitation the rights to use, copy, modify, merge, publish,\ndistribute, sublicense, and/or sell copies of the Software, and to\npermit persons to whom the Software is furnished to do so, subject to\nthe following conditions:\n\nThe above copyright notice and this permission notice shall be\nincluded in all copies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND,\nEXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF\nMERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND\nNONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE\nLIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION\nOF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION\nWITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.\n"""
+    [[builds.licenses]]
+    filename = "sfparse-COPYING"
+    license_type = "MIT"
+    license_text = """The MIT License\n\nCopyright (c) 2023 sfparse contributors\n\nPermission is hereby granted, free of charge, to any person obtaining\na copy of this software and associated documentation files (the\n\"Software\"), to deal in the Software without restriction, including\nwithout limitation the rights to use, copy, modify, merge, publish,\ndistribute, sublicense, and/or sell copies of the Software, and to\npermit persons to whom the Software is furnished to do so, subject to\nthe following conditions:\n\nThe above copyright notice and this permission notice shall be\nincluded in all copies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND,\nEXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF\nMERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND\nNONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE\nLIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION\nOF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION\nWITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.\n"""
+
+    [[builds.products]]
+    flags = ["RTLD_DEEPBIND", "RTLD_LAZY"]
+    path = "lib/libnghttp3.so.9.10.0"
+    linkage = "dynamic"
+    type = "library"
+    name = "libnghttp3"
+    soname = "libnghttp3.so.9"
+    system_deps = ["c"]
+    deps = []
+
+    [builds.auxilliary_artifacts.extract_log]
+    treehash = "sha1:0ac5cadf015b605990a5d4ed4a9e70f6f78c3e67"
+
+        [[builds.auxilliary_artifacts.extract_log.download_sources]]
+        tarball_hash = "sha256:5789b34d470245fcb21e0493810b06b6e21356894d053fe942f33b00e9c3b4be"
+        url = "https://github.com/JuliaBinaryWrappers/nghttp3_jll.jl/releases/download/nghttp3-v1.20.0/nghttp3-extract_log.v1.20.0.x86_64-unknown-freebsd14.1.tar.gz"
+
+    [builds.auxilliary_artifacts.build_log]
+    treehash = "sha1:df14325a0c141ab45e65e11b50993969e0330231"
+
+        [[builds.auxilliary_artifacts.build_log.download_sources]]
+        tarball_hash = "sha256:558bd84877752e33410d0ae8e4812ba5f606a6290f7a4b423a093d3780b8a270"
+        url = "https://github.com/JuliaBinaryWrappers/nghttp3_jll.jl/releases/download/nghttp3-v1.20.0/nghttp3-build_log.v1.20.0.x86_64-unknown-freebsd14.1.tar.gz"
+
+    [[builds.sources]]
+    treehash = "sha1:03d9a85da137c054874d61165e1c46fad5a6d212"
+    url = "https://github.com/ngtcp2/nghttp3/releases/download/v1.20.0/nghttp3-1.20.0.tar.xz"
+
+    [builds.callback_defs]
+[[builds]]
+name = "nghttp3"
+platform = "aarch64-unknown-freebsd14.1"
+deps = []
+lazy = "false"
+src_version = "1.20.0"
+
+    [builds.artifact]
+    treehash = "sha1:0a4494ec2d8599da537e44f461eb06a35104505f"
+
+        [[builds.artifact.download_sources]]
+        tarball_hash = "sha256:66b5bb516d501a08445982c81e68bffab08a603ee0545926fd17bf2035109ac8"
+        url = "https://github.com/JuliaBinaryWrappers/nghttp3_jll.jl/releases/download/nghttp3-v1.20.0/nghttp3.v1.20.0.aarch64-unknown-freebsd14.1.tar.gz"
+
+    [[builds.licenses]]
+    filename = "COPYING"
+    license_type = "MIT"
+    license_text = """The MIT License\n\nCopyright (c) 2019 nghttp3 contributors\n\nPermission is hereby granted, free of charge, to any person obtaining\na copy of this software and associated documentation files (the\n\"Software\"), to deal in the Software without restriction, including\nwithout limitation the rights to use, copy, modify, merge, publish,\ndistribute, sublicense, and/or sell copies of the Software, and to\npermit persons to whom the Software is furnished to do so, subject to\nthe following conditions:\n\nThe above copyright notice and this permission notice shall be\nincluded in all copies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND,\nEXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF\nMERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND\nNONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE\nLIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION\nOF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION\nWITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.\n"""
+    [[builds.licenses]]
+    filename = "sfparse-COPYING"
+    license_type = "MIT"
+    license_text = """The MIT License\n\nCopyright (c) 2023 sfparse contributors\n\nPermission is hereby granted, free of charge, to any person obtaining\na copy of this software and associated documentation files (the\n\"Software\"), to deal in the Software without restriction, including\nwithout limitation the rights to use, copy, modify, merge, publish,\ndistribute, sublicense, and/or sell copies of the Software, and to\npermit persons to whom the Software is furnished to do so, subject to\nthe following conditions:\n\nThe above copyright notice and this permission notice shall be\nincluded in all copies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND,\nEXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF\nMERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND\nNONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE\nLIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION\nOF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION\nWITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.\n"""
+
+    [[builds.products]]
+    flags = ["RTLD_DEEPBIND", "RTLD_LAZY"]
+    path = "lib/libnghttp3.so.9.10.0"
+    linkage = "dynamic"
+    type = "library"
+    name = "libnghttp3"
+    soname = "libnghttp3.so.9"
+    system_deps = ["c"]
+    deps = []
+
+    [builds.auxilliary_artifacts.extract_log]
+    treehash = "sha1:f0e4390ae14cfd67bbd603fc1c9fd57f3e38d801"
+
+        [[builds.auxilliary_artifacts.extract_log.download_sources]]
+        tarball_hash = "sha256:919b11d90ff66cf09061f157b870e988db5fd6fcb62ef070f3d2d230d5b91892"
+        url = "https://github.com/JuliaBinaryWrappers/nghttp3_jll.jl/releases/download/nghttp3-v1.20.0/nghttp3-extract_log.v1.20.0.aarch64-unknown-freebsd14.1.tar.gz"
+
+    [builds.auxilliary_artifacts.build_log]
+    treehash = "sha1:76e60ce4e1dc49615fe3b155c29c0891bdbca73e"
+
+        [[builds.auxilliary_artifacts.build_log.download_sources]]
+        tarball_hash = "sha256:b01316d4a48902da0d242aa075bbb2f38e94721c1a15a0ff7766bc3539abcc61"
+        url = "https://github.com/JuliaBinaryWrappers/nghttp3_jll.jl/releases/download/nghttp3-v1.20.0/nghttp3-build_log.v1.20.0.aarch64-unknown-freebsd14.1.tar.gz"
+
+    [[builds.sources]]
+    treehash = "sha1:03d9a85da137c054874d61165e1c46fad5a6d212"
+    url = "https://github.com/ngtcp2/nghttp3/releases/download/v1.20.0/nghttp3-1.20.0.tar.xz"
+
+    [builds.callback_defs]
+[[builds]]
+name = "nghttp3"
+platform = "x86_64-linux-gnu-sanitize+memory"
+deps = []
+lazy = "false"
+src_version = "1.20.0"
+
+    [builds.artifact]
+    treehash = "sha1:41a37d879a44eadbb447ee1c3810b838481771ec"
+
+        [[builds.artifact.download_sources]]
+        tarball_hash = "sha256:a52436744d0f859d0c600c12df8d69b6782e46c2a227f095585a5b2550883f1b"
+        url = "https://github.com/JuliaBinaryWrappers/nghttp3_jll.jl/releases/download/nghttp3-v1.20.0/nghttp3.v1.20.0.x86_64-linux-gnu-sanitize+memory.tar.gz"
+
+    [[builds.licenses]]
+    filename = "COPYING"
+    license_type = "MIT"
+    license_text = """The MIT License\n\nCopyright (c) 2019 nghttp3 contributors\n\nPermission is hereby granted, free of charge, to any person obtaining\na copy of this software and associated documentation files (the\n\"Software\"), to deal in the Software without restriction, including\nwithout limitation the rights to use, copy, modify, merge, publish,\ndistribute, sublicense, and/or sell copies of the Software, and to\npermit persons to whom the Software is furnished to do so, subject to\nthe following conditions:\n\nThe above copyright notice and this permission notice shall be\nincluded in all copies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND,\nEXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF\nMERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND\nNONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE\nLIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION\nOF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION\nWITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.\n"""
+    [[builds.licenses]]
+    filename = "sfparse-COPYING"
+    license_type = "MIT"
+    license_text = """The MIT License\n\nCopyright (c) 2023 sfparse contributors\n\nPermission is hereby granted, free of charge, to any person obtaining\na copy of this software and associated documentation files (the\n\"Software\"), to deal in the Software without restriction, including\nwithout limitation the rights to use, copy, modify, merge, publish,\ndistribute, sublicense, and/or sell copies of the Software, and to\npermit persons to whom the Software is furnished to do so, subject to\nthe following conditions:\n\nThe above copyright notice and this permission notice shall be\nincluded in all copies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND,\nEXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF\nMERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND\nNONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE\nLIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION\nOF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION\nWITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.\n"""
+
+    [[builds.products]]
+    flags = ["RTLD_DEEPBIND", "RTLD_LAZY"]
+    path = "lib/libnghttp3.so.9.10.0"
+    linkage = "dynamic"
+    type = "library"
+    name = "libnghttp3"
+    soname = "libnghttp3.so.9"
+    system_deps = ["c"]
+    deps = []
+
+    [builds.auxilliary_artifacts.extract_log]
+    treehash = "sha1:fc97bc3ba04c3a3ad6fc05b83c224aae6eda65f7"
+
+        [[builds.auxilliary_artifacts.extract_log.download_sources]]
+        tarball_hash = "sha256:d727eff27b18db66c6a16b3d2cf53765552e557ff4a0adaa7ef9900cc11948de"
+        url = "https://github.com/JuliaBinaryWrappers/nghttp3_jll.jl/releases/download/nghttp3-v1.20.0/nghttp3-extract_log.v1.20.0.x86_64-linux-gnu-sanitize+memory.tar.gz"
+
+    [builds.auxilliary_artifacts.build_log]
+    treehash = "sha1:846b629f5e7c2b0d3f786a11525360cc7f7cbe8f"
+
+        [[builds.auxilliary_artifacts.build_log.download_sources]]
+        tarball_hash = "sha256:691ff06af77a5529e85b2e5b46bc089185a03e9204517a01806b66b862fd61f4"
+        url = "https://github.com/JuliaBinaryWrappers/nghttp3_jll.jl/releases/download/nghttp3-v1.20.0/nghttp3-build_log.v1.20.0.x86_64-linux-gnu-sanitize+memory.tar.gz"
+
+    [[builds.sources]]
+    treehash = "sha1:03d9a85da137c054874d61165e1c46fad5a6d212"
+    url = "https://github.com/ngtcp2/nghttp3/releases/download/v1.20.0/nghttp3-1.20.0.tar.xz"
+
+    [builds.callback_defs]
